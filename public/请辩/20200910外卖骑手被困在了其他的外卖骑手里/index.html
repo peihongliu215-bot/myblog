@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr">
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="\n外卖骑手，被困在了其他的外卖骑手里 原创 我是蔡垒磊 请辩 文：蔡垒磊\n《人物》发表了一篇叫《外卖骑手，困在系统里》的文章，引起轩然大波。\n人物团队追踪了近半年的外卖小哥生存状况，深扒了外卖链条各环节，试图找出外卖小哥频繁逆行、事故率高企背后的原因，文章引用了大量的采访、大量的数据、大量的新闻，po上了大量“勾人情绪”的图片，但却并没有触及问题的核心。\n这就是当下多数“深度文”的通病：试图通过一些组合性的碎片信息，唤起读者的同理心，看起来“证据严谨”地向读者传递自己的观点，但其实只是把浅薄的内核套上了一个精美的包装然后再贩卖给读者。\n外卖骑手被困在了哪里？\n真的困在了外卖平台的算法里？\n真的只要外卖平台给一点算法时间上的“宽限”，外卖小哥就不再闯红灯、不再逆行、不再需要用生命去送餐了？\n我们来证明一下这件事。\n昨天饿了么给了一个宽限5分钟10分钟的选项，说消费者可以通过点击这个选项，来决定给骑手一点宽限的空间，被网友怒喷说甩锅给消费者，因为这样的话，不点就莫名背上了道德负担。\n美团吸取教训，马上出了8分钟政策，这个8分钟是美团给骑手的8分钟，而不是让消费者去做这个选择。\n饿了么早交卷，想抢个头彩，而美团晚交卷，先观察对手策略的风评再调整。\n这是“整改”么？薅了一批程序员的头发，临时去解决的也不是外卖小哥的问题，而是另一种获取用户好感的商业竞争罢了。\n要解决整件事，就要先看看 外卖小哥为什么会被困在系统里？\n我们平时点单的时候都会有多少公里、配送时间多久的显示，相信多数人都非常熟悉，那么这个时间是怎么算出来的？\n如果你觉得这是由“xx公里所以应该xx分钟”这样计算出来的，那说明你还活在上一个世纪，如果是这样，我直接写一个简单函数就行了，偌大一家公司连算法工程师的钱也能省下。\n显然，每一家餐厅出菜的时间都是不一样的，路况也不一样，你要这样操盘，美团交给你就完蛋了。\n我们当然应该采用大数据的方式，就是根据其他人送餐分别用了多久，来实时喂养这个“下一单应该给出多少时间”的系统，这样才是合理的。 一旦这个路段突然出了什么状况，大家的配送时间都长了，也不至于大家都被罚，毕竟某个时间大家都送不到，那就说明这个地方或者这个餐馆肯定有特殊性，就得自动把时间延长； 而某个时间大家都能送到而你送不到，那说明你能力不行，或者你到处晃荡，反正是你的问题。\n算法本身是合理的，但人有差异性。\n你可以现在去点个外卖，明天同样的时间点同样的外卖，就算餐馆同一个时间出菜，小哥到达的时间也一定不同，一个是离取餐地的远近，另一个是骑手本身就有快慢。\n如果某个小哥连续闯红灯+逆行，那么理论上他就会比其他骑手都快，为了多赚钱，都能理解，别过度指责人家，毕竟你不知道人家家里是不是有80高堂和多少个4岁小儿要养。\n那如果有N个小哥这么做呢？\n一个非常直观的结果就是“算法会认为这就应该是合理时间”，算法从来不会看过程，而是结果，所以算法会缩短这段距离的配送时间，这会导致原本你正常配送没问题，但现在你就要超时了。\n如果你不想被罚钱，要么跟上，要么走人。\n这就是外卖小哥被困在系统里的原因，并不是系统给出的配送时间太短，因为系统是不可能理解什么是“正好”的，是他自己相对于其他人太慢。\n一个相对问题，你永远无法从绝对时间上去解决。\n我们都上过班、上过学，如果今天学校突然告诉你，我们给出10分钟的宽限，为了让大家上班上学可以不闯红灯，你会怎么做？\n你会多睡10分钟，然后还是闯红灯，原本每个人都8点半到，全部都会变成8点40到，而这中间大家该怎么上班上学还是怎么上班上学——你给出的福利，并不会如你所愿给到安全，而是给了睡眠和刷手机。\n同理，给出再多的宽限时间，也不过是给激进的小哥多创点收入而已，他们该闯还是闯，该逆行还是逆行，而其他小哥呢？要么继续跟上，要么迟早还是被算法淘汰。\n所以重点在哪里？\n重点在于这件事是普罗大众都能做的事，有手有脚就无门槛，你想在这样一件事情上拿到较好的收入，是绝对不可能的，因为它违背了经济学规律。\nif 这件事真的有好的收入； then\n大量比你廉价得多的劳动力涌入；\nthen\n你的竞争力大大降低；\nthen\n你的收入大大降低。\n前几天有个这样的言论很有意思：\n拿外卖小哥跟程序员比：\n1.拿稳定收益跟爆发式收益比。 程序员这个月就算1万，下个月还是1万，外卖小哥呢，能保证吗？这就像一个大学生，暑假补课赚了1万，于是这个大学生就成了月入1万？\n2.拿天花板跟普通比。 全国有多少外卖小哥月入2万？就跟前段时间的地摊热一样，动不动就摆摊月入3万，你怎么不辞掉月入3000的工作去摆摊呢？程序员1万月薪什么水平，而外卖小哥又需要什么水平，需要付出多少潜在的风险代价？\n很多代价只有在被兑现的时候，才会明白之前的收入仅仅是风险溢价，只是之前风险并未兑现罢了。\n这两者的收入根本就没有可比性。\n所以做外卖小哥没问题，我们的生活也需要外卖小哥，但你需要反思一下，为什么你只能跟大量把生命看得更轻的人去争抢一碗饭？既然你把命看得更重，那你为什么不避开跟他们的直接竞争？他们会为了10块钱逆行，你不会，那这里就不怎么适合你。\n这本质上是个竞争人数和你的竞争者对报酬和风险的期待问题，哪里是平台给点“时间宽限”就可以解决的。\n那有人可能会有疑问，为什么算法一定要做成“别人能送到就得要求我也要送到”呢？\n能不能不做成这样？\n能，饿了么可以做成这样，然后慢慢的，一些消费者就会卸载它，慢慢的，商家会去美团，慢慢的，那些能接受晚点配送的看似很宽容的消费者由于在饿了么点不到自己想要的外卖，也会转去美团。\n情怀能够打动一部分人，但那是锦上添花，如果情怀会伤害商业，这些被打动的人迟早还是会抛弃你。\n那能不能由国家出一个算法，所有的外卖平台都必须用这个算法？\n能，但外卖行业要“关爱”，打车行业就不需要了？还有其他行业呢？最好各行各业都这样，那我们国家会成功地退回到几十年前。\n系统没问题，所有的整改，都只是迎合消费者情绪—— 消费者要快，消费者要省，消费者还要悲天悯人。\n这三只脚，前两只脚是消费者用脚投票的刚性需求，所以只能从第三只脚动刀，让消费者“自认为”得到了情绪释放，就可以了。\n所以外卖骑手，一定不是被困在系统里，这话不对。外卖骑手，是被困在了自己的技能门槛里，被困在了其他的外卖骑手里。\n预览时标签不可点\n">
+<title>外卖骑手被困在了其他的外卖骑手里</title>
+
+<link rel='canonical' href='http://localhost:1313/%E8%AF%B7%E8%BE%A9/20200910%E5%A4%96%E5%8D%96%E9%AA%91%E6%89%8B%E8%A2%AB%E5%9B%B0%E5%9C%A8%E4%BA%86%E5%85%B6%E4%BB%96%E7%9A%84%E5%A4%96%E5%8D%96%E9%AA%91%E6%89%8B%E9%87%8C/'>
+
+<link rel="stylesheet" href="/scss/style.min.6a692fd055deae459f2a9767f57f3855ba80cafd5041317f24f7360f6ca47cdf.css"><meta property='og:title' content="外卖骑手被困在了其他的外卖骑手里">
+<meta property='og:description' content="\n外卖骑手，被困在了其他的外卖骑手里 原创 我是蔡垒磊 请辩 文：蔡垒磊\n《人物》发表了一篇叫《外卖骑手，困在系统里》的文章，引起轩然大波。\n人物团队追踪了近半年的外卖小哥生存状况，深扒了外卖链条各环节，试图找出外卖小哥频繁逆行、事故率高企背后的原因，文章引用了大量的采访、大量的数据、大量的新闻，po上了大量“勾人情绪”的图片，但却并没有触及问题的核心。\n这就是当下多数“深度文”的通病：试图通过一些组合性的碎片信息，唤起读者的同理心，看起来“证据严谨”地向读者传递自己的观点，但其实只是把浅薄的内核套上了一个精美的包装然后再贩卖给读者。\n外卖骑手被困在了哪里？\n真的困在了外卖平台的算法里？\n真的只要外卖平台给一点算法时间上的“宽限”，外卖小哥就不再闯红灯、不再逆行、不再需要用生命去送餐了？\n我们来证明一下这件事。\n昨天饿了么给了一个宽限5分钟10分钟的选项，说消费者可以通过点击这个选项，来决定给骑手一点宽限的空间，被网友怒喷说甩锅给消费者，因为这样的话，不点就莫名背上了道德负担。\n美团吸取教训，马上出了8分钟政策，这个8分钟是美团给骑手的8分钟，而不是让消费者去做这个选择。\n饿了么早交卷，想抢个头彩，而美团晚交卷，先观察对手策略的风评再调整。\n这是“整改”么？薅了一批程序员的头发，临时去解决的也不是外卖小哥的问题，而是另一种获取用户好感的商业竞争罢了。\n要解决整件事，就要先看看 外卖小哥为什么会被困在系统里？\n我们平时点单的时候都会有多少公里、配送时间多久的显示，相信多数人都非常熟悉，那么这个时间是怎么算出来的？\n如果你觉得这是由“xx公里所以应该xx分钟”这样计算出来的，那说明你还活在上一个世纪，如果是这样，我直接写一个简单函数就行了，偌大一家公司连算法工程师的钱也能省下。\n显然，每一家餐厅出菜的时间都是不一样的，路况也不一样，你要这样操盘，美团交给你就完蛋了。\n我们当然应该采用大数据的方式，就是根据其他人送餐分别用了多久，来实时喂养这个“下一单应该给出多少时间”的系统，这样才是合理的。 一旦这个路段突然出了什么状况，大家的配送时间都长了，也不至于大家都被罚，毕竟某个时间大家都送不到，那就说明这个地方或者这个餐馆肯定有特殊性，就得自动把时间延长； 而某个时间大家都能送到而你送不到，那说明你能力不行，或者你到处晃荡，反正是你的问题。\n算法本身是合理的，但人有差异性。\n你可以现在去点个外卖，明天同样的时间点同样的外卖，就算餐馆同一个时间出菜，小哥到达的时间也一定不同，一个是离取餐地的远近，另一个是骑手本身就有快慢。\n如果某个小哥连续闯红灯+逆行，那么理论上他就会比其他骑手都快，为了多赚钱，都能理解，别过度指责人家，毕竟你不知道人家家里是不是有80高堂和多少个4岁小儿要养。\n那如果有N个小哥这么做呢？\n一个非常直观的结果就是“算法会认为这就应该是合理时间”，算法从来不会看过程，而是结果，所以算法会缩短这段距离的配送时间，这会导致原本你正常配送没问题，但现在你就要超时了。\n如果你不想被罚钱，要么跟上，要么走人。\n这就是外卖小哥被困在系统里的原因，并不是系统给出的配送时间太短，因为系统是不可能理解什么是“正好”的，是他自己相对于其他人太慢。\n一个相对问题，你永远无法从绝对时间上去解决。\n我们都上过班、上过学，如果今天学校突然告诉你，我们给出10分钟的宽限，为了让大家上班上学可以不闯红灯，你会怎么做？\n你会多睡10分钟，然后还是闯红灯，原本每个人都8点半到，全部都会变成8点40到，而这中间大家该怎么上班上学还是怎么上班上学——你给出的福利，并不会如你所愿给到安全，而是给了睡眠和刷手机。\n同理，给出再多的宽限时间，也不过是给激进的小哥多创点收入而已，他们该闯还是闯，该逆行还是逆行，而其他小哥呢？要么继续跟上，要么迟早还是被算法淘汰。\n所以重点在哪里？\n重点在于这件事是普罗大众都能做的事，有手有脚就无门槛，你想在这样一件事情上拿到较好的收入，是绝对不可能的，因为它违背了经济学规律。\nif 这件事真的有好的收入； then\n大量比你廉价得多的劳动力涌入；\nthen\n你的竞争力大大降低；\nthen\n你的收入大大降低。\n前几天有个这样的言论很有意思：\n拿外卖小哥跟程序员比：\n1.拿稳定收益跟爆发式收益比。 程序员这个月就算1万，下个月还是1万，外卖小哥呢，能保证吗？这就像一个大学生，暑假补课赚了1万，于是这个大学生就成了月入1万？\n2.拿天花板跟普通比。 全国有多少外卖小哥月入2万？就跟前段时间的地摊热一样，动不动就摆摊月入3万，你怎么不辞掉月入3000的工作去摆摊呢？程序员1万月薪什么水平，而外卖小哥又需要什么水平，需要付出多少潜在的风险代价？\n很多代价只有在被兑现的时候，才会明白之前的收入仅仅是风险溢价，只是之前风险并未兑现罢了。\n这两者的收入根本就没有可比性。\n所以做外卖小哥没问题，我们的生活也需要外卖小哥，但你需要反思一下，为什么你只能跟大量把生命看得更轻的人去争抢一碗饭？既然你把命看得更重，那你为什么不避开跟他们的直接竞争？他们会为了10块钱逆行，你不会，那这里就不怎么适合你。\n这本质上是个竞争人数和你的竞争者对报酬和风险的期待问题，哪里是平台给点“时间宽限”就可以解决的。\n那有人可能会有疑问，为什么算法一定要做成“别人能送到就得要求我也要送到”呢？\n能不能不做成这样？\n能，饿了么可以做成这样，然后慢慢的，一些消费者就会卸载它，慢慢的，商家会去美团，慢慢的，那些能接受晚点配送的看似很宽容的消费者由于在饿了么点不到自己想要的外卖，也会转去美团。\n情怀能够打动一部分人，但那是锦上添花，如果情怀会伤害商业，这些被打动的人迟早还是会抛弃你。\n那能不能由国家出一个算法，所有的外卖平台都必须用这个算法？\n能，但外卖行业要“关爱”，打车行业就不需要了？还有其他行业呢？最好各行各业都这样，那我们国家会成功地退回到几十年前。\n系统没问题，所有的整改，都只是迎合消费者情绪—— 消费者要快，消费者要省，消费者还要悲天悯人。\n这三只脚，前两只脚是消费者用脚投票的刚性需求，所以只能从第三只脚动刀，让消费者“自认为”得到了情绪释放，就可以了。\n所以外卖骑手，一定不是被困在系统里，这话不对。外卖骑手，是被困在了自己的技能门槛里，被困在了其他的外卖骑手里。\n预览时标签不可点\n">
+<meta property='og:url' content='http://localhost:1313/%E8%AF%B7%E8%BE%A9/20200910%E5%A4%96%E5%8D%96%E9%AA%91%E6%89%8B%E8%A2%AB%E5%9B%B0%E5%9C%A8%E4%BA%86%E5%85%B6%E4%BB%96%E7%9A%84%E5%A4%96%E5%8D%96%E9%AA%91%E6%89%8B%E9%87%8C/'>
+<meta property='og:site_name' content='芊墨的个人博客'>
+<meta property='og:type' content='article'><meta property='article:section' content='请辩' /><meta property='article:tag' content='辩论' /><meta property='article:published_time' content='2020-09-10T12:00:00&#43;08:00'/><meta property='article:modified_time' content='2020-09-10T12:00:00&#43;08:00'/>
+<meta name="twitter:title" content="外卖骑手被困在了其他的外卖骑手里">
+<meta name="twitter:description" content="\n外卖骑手，被困在了其他的外卖骑手里 原创 我是蔡垒磊 请辩 文：蔡垒磊\n《人物》发表了一篇叫《外卖骑手，困在系统里》的文章，引起轩然大波。\n人物团队追踪了近半年的外卖小哥生存状况，深扒了外卖链条各环节，试图找出外卖小哥频繁逆行、事故率高企背后的原因，文章引用了大量的采访、大量的数据、大量的新闻，po上了大量“勾人情绪”的图片，但却并没有触及问题的核心。\n这就是当下多数“深度文”的通病：试图通过一些组合性的碎片信息，唤起读者的同理心，看起来“证据严谨”地向读者传递自己的观点，但其实只是把浅薄的内核套上了一个精美的包装然后再贩卖给读者。\n外卖骑手被困在了哪里？\n真的困在了外卖平台的算法里？\n真的只要外卖平台给一点算法时间上的“宽限”，外卖小哥就不再闯红灯、不再逆行、不再需要用生命去送餐了？\n我们来证明一下这件事。\n昨天饿了么给了一个宽限5分钟10分钟的选项，说消费者可以通过点击这个选项，来决定给骑手一点宽限的空间，被网友怒喷说甩锅给消费者，因为这样的话，不点就莫名背上了道德负担。\n美团吸取教训，马上出了8分钟政策，这个8分钟是美团给骑手的8分钟，而不是让消费者去做这个选择。\n饿了么早交卷，想抢个头彩，而美团晚交卷，先观察对手策略的风评再调整。\n这是“整改”么？薅了一批程序员的头发，临时去解决的也不是外卖小哥的问题，而是另一种获取用户好感的商业竞争罢了。\n要解决整件事，就要先看看 外卖小哥为什么会被困在系统里？\n我们平时点单的时候都会有多少公里、配送时间多久的显示，相信多数人都非常熟悉，那么这个时间是怎么算出来的？\n如果你觉得这是由“xx公里所以应该xx分钟”这样计算出来的，那说明你还活在上一个世纪，如果是这样，我直接写一个简单函数就行了，偌大一家公司连算法工程师的钱也能省下。\n显然，每一家餐厅出菜的时间都是不一样的，路况也不一样，你要这样操盘，美团交给你就完蛋了。\n我们当然应该采用大数据的方式，就是根据其他人送餐分别用了多久，来实时喂养这个“下一单应该给出多少时间”的系统，这样才是合理的。 一旦这个路段突然出了什么状况，大家的配送时间都长了，也不至于大家都被罚，毕竟某个时间大家都送不到，那就说明这个地方或者这个餐馆肯定有特殊性，就得自动把时间延长； 而某个时间大家都能送到而你送不到，那说明你能力不行，或者你到处晃荡，反正是你的问题。\n算法本身是合理的，但人有差异性。\n你可以现在去点个外卖，明天同样的时间点同样的外卖，就算餐馆同一个时间出菜，小哥到达的时间也一定不同，一个是离取餐地的远近，另一个是骑手本身就有快慢。\n如果某个小哥连续闯红灯+逆行，那么理论上他就会比其他骑手都快，为了多赚钱，都能理解，别过度指责人家，毕竟你不知道人家家里是不是有80高堂和多少个4岁小儿要养。\n那如果有N个小哥这么做呢？\n一个非常直观的结果就是“算法会认为这就应该是合理时间”，算法从来不会看过程，而是结果，所以算法会缩短这段距离的配送时间，这会导致原本你正常配送没问题，但现在你就要超时了。\n如果你不想被罚钱，要么跟上，要么走人。\n这就是外卖小哥被困在系统里的原因，并不是系统给出的配送时间太短，因为系统是不可能理解什么是“正好”的，是他自己相对于其他人太慢。\n一个相对问题，你永远无法从绝对时间上去解决。\n我们都上过班、上过学，如果今天学校突然告诉你，我们给出10分钟的宽限，为了让大家上班上学可以不闯红灯，你会怎么做？\n你会多睡10分钟，然后还是闯红灯，原本每个人都8点半到，全部都会变成8点40到，而这中间大家该怎么上班上学还是怎么上班上学——你给出的福利，并不会如你所愿给到安全，而是给了睡眠和刷手机。\n同理，给出再多的宽限时间，也不过是给激进的小哥多创点收入而已，他们该闯还是闯，该逆行还是逆行，而其他小哥呢？要么继续跟上，要么迟早还是被算法淘汰。\n所以重点在哪里？\n重点在于这件事是普罗大众都能做的事，有手有脚就无门槛，你想在这样一件事情上拿到较好的收入，是绝对不可能的，因为它违背了经济学规律。\nif 这件事真的有好的收入； then\n大量比你廉价得多的劳动力涌入；\nthen\n你的竞争力大大降低；\nthen\n你的收入大大降低。\n前几天有个这样的言论很有意思：\n拿外卖小哥跟程序员比：\n1.拿稳定收益跟爆发式收益比。 程序员这个月就算1万，下个月还是1万，外卖小哥呢，能保证吗？这就像一个大学生，暑假补课赚了1万，于是这个大学生就成了月入1万？\n2.拿天花板跟普通比。 全国有多少外卖小哥月入2万？就跟前段时间的地摊热一样，动不动就摆摊月入3万，你怎么不辞掉月入3000的工作去摆摊呢？程序员1万月薪什么水平，而外卖小哥又需要什么水平，需要付出多少潜在的风险代价？\n很多代价只有在被兑现的时候，才会明白之前的收入仅仅是风险溢价，只是之前风险并未兑现罢了。\n这两者的收入根本就没有可比性。\n所以做外卖小哥没问题，我们的生活也需要外卖小哥，但你需要反思一下，为什么你只能跟大量把生命看得更轻的人去争抢一碗饭？既然你把命看得更重，那你为什么不避开跟他们的直接竞争？他们会为了10块钱逆行，你不会，那这里就不怎么适合你。\n这本质上是个竞争人数和你的竞争者对报酬和风险的期待问题，哪里是平台给点“时间宽限”就可以解决的。\n那有人可能会有疑问，为什么算法一定要做成“别人能送到就得要求我也要送到”呢？\n能不能不做成这样？\n能，饿了么可以做成这样，然后慢慢的，一些消费者就会卸载它，慢慢的，商家会去美团，慢慢的，那些能接受晚点配送的看似很宽容的消费者由于在饿了么点不到自己想要的外卖，也会转去美团。\n情怀能够打动一部分人，但那是锦上添花，如果情怀会伤害商业，这些被打动的人迟早还是会抛弃你。\n那能不能由国家出一个算法，所有的外卖平台都必须用这个算法？\n能，但外卖行业要“关爱”，打车行业就不需要了？还有其他行业呢？最好各行各业都这样，那我们国家会成功地退回到几十年前。\n系统没问题，所有的整改，都只是迎合消费者情绪—— 消费者要快，消费者要省，消费者还要悲天悯人。\n这三只脚，前两只脚是消费者用脚投票的刚性需求，所以只能从第三只脚动刀，让消费者“自认为”得到了情绪释放，就可以了。\n所以外卖骑手，一定不是被困在系统里，这话不对。外卖骑手，是被困在了自己的技能门槛里，被困在了其他的外卖骑手里。\n预览时标签不可点\n">
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column compact"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="Toggle Menu">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+            
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">芊墨的个人博客</a></h1>
+            <h2 class="site-description">记忆承载</h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>首页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/memory-archives/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>记忆承载</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/%E8%AF%B7%E8%BE%A9/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
+  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
+</svg>
+
+
+
+                
+                <span>请辩</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/archives/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>归档</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/search/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>搜索</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span>Dark Mode</span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            <a href="/categories/%E8%AF%B7%E8%BE%A9/" >
+                请辩
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/%E8%AF%B7%E8%BE%A9/20200910%E5%A4%96%E5%8D%96%E9%AA%91%E6%89%8B%E8%A2%AB%E5%9B%B0%E5%9C%A8%E4%BA%86%E5%85%B6%E4%BB%96%E7%9A%84%E5%A4%96%E5%8D%96%E9%AA%91%E6%89%8B%E9%87%8C/">外卖骑手被困在了其他的外卖骑手里</a>
+        </h2>
+    
+        
+    </div>
+
+    
+    
+    
+    
+    <footer class="article-time">
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                <time class="article-time--published">Sep 10, 2020</time>
+            </div>
+        
+
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                <time class="article-time--reading">
+                    1 minute read
+                </time>
+            </div>
+        
+    </footer>
+    
+
+    
+</div>
+
+</header>
+
+    <section class="article-content">
+    
+    
+    <p><img src="https://mmbiz.qlogo.cn/mmbiz_jpg/icbNq9nlzVjoHoafjW8icqUib4IO0tsXQEic1Yhl7pByibAziceoyPsy4w5UDLCOYtGTee9VYqWpxzBgBJEmt7AjyTKg/0?wx_fmt=jpeg"
+	
+	
+	
+	loading="lazy"
+	
+		alt="cover_image"
+	
+	
+></p>
+<h1 id="外卖骑手被困在了其他的外卖骑手里">外卖骑手，被困在了其他的外卖骑手里
+</h1><p>原创  我是蔡垒磊  <a class="link" href="javascript:void%5c%280%5c%29;" > 请辩 </a></p>
+<hr>
+<p><img src="https://mmbiz.qpic.cn/mmbiz_gif/CqVtn2pH8E4cacfiavAegpVicYTW2qQlu6jmAqxwy3VvPSFycTd2am9iaqwibwttMMyEZuWEicPO02XJQAT7g4xHmzA/640?wx_fmt=gif"
+	
+	
+	
+	loading="lazy"
+	
+	
+></p>
+<p><strong>文：蔡垒磊</strong></p>
+<p>《人物》发表了一篇叫《外卖骑手，困在系统里》的文章，引起轩然大波。<br>
+人物团队追踪了近半年的外卖小哥生存状况，深扒了外卖链条各环节，试图找出外卖小哥频繁逆行、事故率高企背后的原因，文章引用了大量的采访、大量的数据、大量的新闻，po上了大量“勾人情绪”的图片，但却并没有触及问题的核心。<br>
+这就是当下多数“深度文”的通病：试图通过一些组合性的碎片信息，唤起读者的同理心，看起来“证据严谨”地向读者传递自己的观点，但其实只是把浅薄的内核套上了一个精美的包装然后再贩卖给读者。</p>
+<p>外卖骑手被困在了哪里？</p>
+<p>真的困在了外卖平台的算法里？</p>
+<p>真的只要外卖平台给一点算法时间上的“宽限”，外卖小哥就不再闯红灯、不再逆行、不再需要用生命去送餐了？</p>
+<p>我们来证明一下这件事。<br>
+昨天饿了么给了一个宽限5分钟10分钟的选项，说消费者可以通过点击这个选项，来决定给骑手一点宽限的空间，被网友怒喷说甩锅给消费者，因为这样的话，不点就莫名背上了道德负担。<br>
+美团吸取教训，马上出了8分钟政策，这个8分钟是美团给骑手的8分钟，而不是让消费者去做这个选择。</p>
+<p>饿了么早交卷，想抢个头彩，而美团晚交卷，先观察对手策略的风评再调整。<br>
+这是“整改”么？薅了一批程序员的头发，临时去解决的也不是外卖小哥的问题，而是另一种获取用户好感的商业竞争罢了。<br>
+要解决整件事，就要先看看  <strong>外卖小哥为什么会被困在系统里？</strong></p>
+<p>我们平时点单的时候都会有多少公里、配送时间多久的显示，相信多数人都非常熟悉，那么这个时间是怎么算出来的？<br>
+如果你觉得这是由“xx公里所以应该xx分钟”这样计算出来的，那说明你还活在上一个世纪，如果是这样，我直接写一个简单函数就行了，偌大一家公司连算法工程师的钱也能省下。</p>
+<p>显然，每一家餐厅出菜的时间都是不一样的，路况也不一样，你要这样操盘，美团交给你就完蛋了。</p>
+<p>我们当然应该采用大数据的方式，就是根据其他人送餐分别用了多久，来实时喂养这个“下一单应该给出多少时间”的系统，这样才是合理的。
+一旦这个路段突然出了什么状况，大家的配送时间都长了，也不至于大家都被罚，毕竟某个时间大家都送不到，那就说明这个地方或者这个餐馆肯定有特殊性，就得自动把时间延长；
+而某个时间大家都能送到而你送不到，那说明你能力不行，或者你到处晃荡，反正是你的问题。<br>
+<strong>算法本身是合理的，但人有差异性。</strong></p>
+<p>你可以现在去点个外卖，明天同样的时间点同样的外卖，就算餐馆同一个时间出菜，小哥到达的时间也一定不同，一个是离取餐地的远近，另一个是骑手本身就有快慢。</p>
+<p>如果某个小哥连续闯红灯+逆行，那么理论上他就会比其他骑手都快，为了多赚钱，都能理解，别过度指责人家，毕竟你不知道人家家里是不是有80高堂和多少个4岁小儿要养。<br>
+那如果有N个小哥这么做呢？</p>
+<p>一个非常直观的结果就是“算法会认为这就应该是合理时间”，算法从来不会看过程，而是结果，所以算法会缩短这段距离的配送时间，这会导致原本你正常配送没问题，但现在你就要超时了。</p>
+<p><strong>如果你不想被罚钱，要么跟上，要么走人。</strong><br>
+<strong>这就是外卖小哥被困在系统里的原因，并不是系统给出的配送时间太短，因为系统是不可能理解什么是“正好”的，是他自己相对于其他人太慢。</strong><br>
+<strong>一个相对问题，你永远无法从绝对时间上去解决。</strong></p>
+<p>我们都上过班、上过学，如果今天学校突然告诉你，我们给出10分钟的宽限，为了让大家上班上学可以不闯红灯，你会怎么做？</p>
+<p>你会多睡10分钟，然后还是闯红灯，原本每个人都8点半到，全部都会变成8点40到，而这中间大家该怎么上班上学还是怎么上班上学——你给出的福利，并不会如你所愿给到安全，而是给了睡眠和刷手机。<br>
+同理，给出再多的宽限时间，也不过是给激进的小哥多创点收入而已，他们该闯还是闯，该逆行还是逆行，而其他小哥呢？要么继续跟上，要么迟早还是被算法淘汰。</p>
+<p>所以重点在哪里？<br>
+<strong>重点在于这件事是普罗大众都能做的事，有手有脚就无门槛，你想在这样一件事情上拿到较好的收入，是绝对不可能的，因为它违背了经济学规律。</strong><br>
+if  这件事真的有好的收入；  then<br>
+大量比你廉价得多的劳动力涌入；<br>
+then<br>
+你的竞争力大大降低；<br>
+then<br>
+你的收入大大降低。</p>
+<p>前几天有个这样的言论很有意思：<br>
+<img src="https://mmbiz.qpic.cn/mmbiz_png/CqVtn2pH8E4QfmShbQDZ16aSecicOic70hc38ssF6uEK9o6vAVAcMGWYrlIeIoIzBFgsVgXZ8qiaD3tn1LhCtB5Pg/640?wx_fmt=png"
+	
+	
+	
+	loading="lazy"
+	
+	
+><br>
+拿外卖小哥跟程序员比：</p>
+<p><strong>1.拿稳定收益跟爆发式收益比。</strong>
+程序员这个月就算1万，下个月还是1万，外卖小哥呢，能保证吗？这就像一个大学生，暑假补课赚了1万，于是这个大学生就成了月入1万？<br>
+<strong>2.拿天花板跟普通比。</strong>
+全国有多少外卖小哥月入2万？就跟前段时间的地摊热一样，动不动就摆摊月入3万，你怎么不辞掉月入3000的工作去摆摊呢？程序员1万月薪什么水平，而外卖小哥又需要什么水平，需要付出多少潜在的风险代价？<br>
+<img src="https://mmbiz.qpic.cn/mmbiz_jpg/icbNq9nlzVjoHoafjW8icqUib4IO0tsXQEicXgEeDKSuOEZxDfFkNh7FRr6JKnnc4VOmmg8MDTpyicoQ0Dxe5luJTAA/640?wx_fmt=jpeg"
+	
+	
+	
+	loading="lazy"
+	
+	
+><br>
+<strong>很多代价只有在被兑现的时候，才会明白之前的收入仅仅是风险溢价，只是之前风险并未兑现罢了。</strong></p>
+<p>这两者的收入根本就没有可比性。<br>
+所以做外卖小哥没问题，我们的生活也需要外卖小哥，但你需要反思一下，为什么你只能跟大量把生命看得更轻的人去争抢一碗饭？既然你把命看得更重，那你为什么不避开跟他们的直接竞争？他们会为了10块钱逆行，你不会，那这里就不怎么适合你。<br>
+<strong>这本质上是个竞争人数和你的竞争者对报酬和风险的期待问题，哪里是平台给点“时间宽限”就可以解决的。</strong></p>
+<p>那有人可能会有疑问，为什么算法一定要做成“别人能送到就得要求我也要送到”呢？</p>
+<p>能不能不做成这样？</p>
+<p>能，饿了么可以做成这样，然后慢慢的，一些消费者就会卸载它，慢慢的，商家会去美团，慢慢的，那些能接受晚点配送的看似很宽容的消费者由于在饿了么点不到自己想要的外卖，也会转去美团。<br>
+情怀能够打动一部分人，但那是锦上添花，如果情怀会伤害商业，这些被打动的人迟早还是会抛弃你。<br>
+那能不能由国家出一个算法，所有的外卖平台都必须用这个算法？</p>
+<p>能，但外卖行业要“关爱”，打车行业就不需要了？还有其他行业呢？最好各行各业都这样，那我们国家会成功地退回到几十年前。<br>
+系统没问题，所有的整改，都只是迎合消费者情绪—— <strong>消费者要快，消费者要省，消费者还要悲天悯人。</strong><br>
+这三只脚，前两只脚是消费者用脚投票的刚性需求，所以只能从第三只脚动刀，让消费者“自认为”得到了情绪释放，就可以了。<br>
+所以外卖骑手，一定不是被困在系统里，这话不对。外卖骑手，是被困在了自己的技能门槛里，被困在了其他的外卖骑手里。</p>
+<p>预览时标签不可点</p>
+<p>微信扫一扫<br>
+关注该公众号</p>
+<p>微信扫一扫<br>
+使用小程序</p>
+<hr>
+<hr>
+<hr>
+<p>×  分析</p>
+<p>__</p>
+<p><img src="http://mmbiz.qpic.cn/mmbiz_png/kyOou44zraaEA6BfIoOf3UenQIoG9KsGITcW71ClLAVgBCr3VWM6e5g4LYqKeU02Q0xnMY3bJ3kicDtrTicicDUSg/0?wx_fmt=png"
+	
+	
+	
+	loading="lazy"
+	
+		alt="作者头像"
+	
+	
+></p>
+<p>微信扫一扫可打开此内容，<br>
+使用完整服务</p>
+<p>：  ，  ，  ，  ，  ，  ，  ，  ，  ，  ，  ，  ，  。  视频  小程序  赞  ，轻点两下取消赞  在看  ，轻点两下取消在看
+分享  留言  收藏  听过</p>
+
+</section>
+
+
+    <footer class="article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/tags/%E8%BE%A9%E8%AE%BA/">辩论</a>
+        
+    </section>
+
+
+    
+    <section class="article-copyright">
+        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <path d="M14.5 9a3.5 4 0 1 0 0 6" />
+</svg>
+
+
+
+        <span>Licensed under CC BY-NC-SA 4.0</span>
+    </section>
+    </footer>
+
+
+    
+        <link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI&#43;WdtXRGWt2kTvGFasHpSy3SV"crossorigin="anonymous"
+            ><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG&#43;vnGctmUb0ZY0l8"crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"integrity="sha384-&#43;VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4&#43;/RRE05"crossorigin="anonymous"
+                defer
+                >
+            </script><script>
+    window.addEventListener("DOMContentLoaded", () => {
+	const mainArticleElement = document.querySelector(".main-article");
+        renderMathInElement(mainArticleElement, {
+            delimiters: [
+                { left: "$$", right: "$$", display: true },
+                { left: "$", right: "$", display: false },
+                { left: "\\(", right: "\\)", display: false },
+                { left: "\\[", right: "\\]", display: true }
+            ],
+            ignoredClasses: ["gist"]
+        });})
+</script>
+
+    
+</article>
+
+    
+
+    
+
+<aside class="related-content--wrapper">
+    <h2 class="section-title">Related content</h2>
+    <div class="related-content">
+        <div class="flex article-list--tile">
+            
+                
+<article class="">
+    <a href="/%E8%AF%B7%E8%BE%A9/20200907%E8%AF%B7%E8%BE%A9%E5%8D%87%E7%BA%A7%E9%A2%84%E5%91%8A/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">请辩升级预告</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="">
+    <a href="/%E8%AF%B7%E8%BE%A9/2020090410%E4%B8%87%E5%9D%97%E7%9C%9F%E7%9A%84%E5%A4%9F%E4%BD%A0%E8%A3%B8%E8%BE%9E%E4%BA%86%E4%B9%88/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">10万块真的够你裸辞了么</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="">
+    <a href="/%E8%AF%B7%E8%BE%A9/20200831%E5%8F%AA%E6%9C%8920%E4%B8%87%E5%AD%98%E6%AC%BE%E5%A4%9F%E7%BB%93%E5%A9%9A%E4%BA%86%E5%90%97/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">只有20万存款够结婚了吗</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="">
+    <a href="/%E8%AF%B7%E8%BE%A9/20200827%E9%BB%91%E4%BA%BA%E7%9A%84%E5%91%BD%E5%BD%93%E7%84%B6%E6%98%AF%E5%91%BD%E9%82%A3%E5%85%B6%E4%BB%96%E4%BA%BA%E7%9A%84%E5%91%A2/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">黑人的命当然是命那其他人的呢</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="">
+    <a href="/%E8%AF%B7%E8%BE%A9/20200824%E9%85%92%E6%A1%8C%E6%96%87%E5%8C%96%E5%88%AB%E4%BE%AE%E8%BE%B1%E6%96%87%E5%8C%96%E4%BA%86%E5%A5%BD%E5%90%97/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">酒桌文化别侮辱文化了好吗</h2>
+        </div>
+    </a>
+</article>
+
+            
+        </div>
+    </div>
+</aside>
+
+     
+    
+        
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+        2025 芊墨的个人博客
+    </section>
+    
+    <section class="powerby">
+        
+            © 2025 李芊墨 <br/>
+        Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.31.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+    </section>
+</footer>
+
+
+    
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+    
+    <div class="pswp__bg"></div>
+
+    
+    <div class="pswp__scroll-wrap">
+
+        
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        
+        <div class="pswp__ui pswp__ui--hidden">
+
+            <div class="pswp__top-bar">
+
+                
+
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                
+                
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
+                defer
+                >
+            </script><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
+            ><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
+            >
+
+            </main>
+        </div>
+        <script 
+                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
+                
+                >
+            </script><script type="text/javascript" src="/ts/main.b5f500271a2278a799c8f8ff0a0ef390c6e88f2033d6f6565967fea97832a96e.js" defer></script>
+<script>
+    (function () {
+        const customFont = document.createElement('link');
+        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+
+        customFont.type = "text/css";
+        customFont.rel = "stylesheet";
+
+        document.head.appendChild(customFont);
+    }());
+</script>
+
+    </body>
+</html>

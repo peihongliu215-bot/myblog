@@ -1,0 +1,88 @@
+baseURL = 'https://blog.liqianmo.ink/'
+languageCode = 'zh-cn'
+title = '芊墨的个人博客'
+theme = "stack"
+
+[pagination]
+pagerSize = 20
+
+copyright = "© 2025 李芊墨"
+
+[outputs]
+    home = ["HTML", "RSS", "JSON"]
+
+[params]
+    mainSections = ["memory-archives", "请辩", "post"]
+    featuredImageField = "image"
+    rssFullContent = true
+
+[params.search]
+    enable = true
+    type = "fuse"
+    contentLength = 500
+    placeholder = "搜索文章..."
+    maxResultLength = 20
+    snippetLength = 80
+
+[params.footer]
+    since = 2025
+    customText = "© 2025 李芊墨"
+
+[params.sidebar]
+    emoji = "🌟"
+    subtitle = "记忆承载"
+
+[params.sidebar.avatar]
+    enabled = false
+    local = true
+    src = "img/avatar.png"
+
+[params.article]
+    math = true
+    toc = true
+    readingTime = true
+
+[params.article.license]
+    enabled = true
+    default = "Licensed under CC BY-NC-SA 4.0"
+
+[menu]
+    [[menu.main]]
+        identifier = "home"
+        name = "首页"
+        url = "/"
+        weight = -100
+        [menu.main.params]
+            icon = "home"
+    
+    [[menu.main]]
+        identifier = "memory"
+        name = "记忆承载"
+        url = "/memory-archives/"
+        weight = -95
+        [menu.main.params]
+            icon = "archives"
+
+    [[menu.main]]
+        identifier = "qingbian"
+        name = "请辩"
+        url = "/请辩/"
+        weight = -94
+        [menu.main.params]
+            icon = "link"
+
+    [[menu.main]]
+        identifier = "search"
+        name = "搜索"
+        url = "/search/"
+        weight = -85
+        [menu.main.params]
+            icon = "search"
+    
+    [[menu.main]]
+        identifier = "archives"
+        name = "归档"
+        url = "/archives/"
+        weight = -90
+        [menu.main.params]
+            icon = "archives"

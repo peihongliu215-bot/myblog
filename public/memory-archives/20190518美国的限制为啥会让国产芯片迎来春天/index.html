@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr">
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="\n美国的限制，为啥会让国产芯片迎来春天 原创 碧树西风 记忆承载 我们来解读一期科技类的话题，海思总裁昨天的公开信，我们小号转发了。\n可能很多人不一定有完全看懂。\n海思实际上是华为的芯片部门，很多外行老以为我们没芯片，这个理解是不准确的。\n我们有国产芯片，而且挺多，紫光，海思，中芯，长电，中兴微电等等，就不列举了。\n我第二家公司就是做芯片的，我呆过两家做芯片的企业，我自己是一个操作系统工程师出身的投资人。\n我们说硬件需要芯片外加电路板才能跑起来，就像软件需要操作系统，外加一堆驱动，上层应用才能跑起来，是一个道理。\n我研二的时候在第一家公司实习，就是给NPU写操作系统的。CPU应该都听过，NPU对应于CPU，就是一种网络处理器专用的芯片。\n后来到第二家公司，我负责自主芯片对应的linux平台。比如内核，网络，文件系统，等等都是我负责的。\n因为我就是干这个出身的，所以，海思的那封信，我的理解可能和其它行业的人不太一样。\n严格意义上讲，我们缺的不是芯片，而是三件事。\n第一件事是IP核。\n你要知道芯片它是一个整体，它内部还有芯片的芯片，就比如你基于ARM要做一款SOC的芯片。SOC就是系统级芯片，你可以认为它集中了很多能力与一体。\n比如计算能力，解码能力，可能还有其它，比如你把网络的MAC集成进去，都可以。\n那这里面更核心的是IP核，它可能来自，例如ARM公司等等。\n这就意味着，你每做一款芯片，你每卖出去一颗SOC级的芯片，你都要向对方缴纳一定的费用。\n我们缺这个。严格的说，也不是没有IP核，只是同类的，可能落后一些，因为技术这东西，它做着做着，就公开了。你迟早都会有。\n所以你也可以看出来老美急着针对我们是有道理的。\n技术这东西是有上限的，摩尔定律不是永恒的，一旦作为领跑者，他们被上限封住了前进的道路。那后面被我们追上只是时间问题。\n所以，他们会很着急的，反过来封堵我们。\n第二个呢，我们缺流片的工艺。\n我读研的时候念的专业是电路与系统，按说这个专业毕业了就该做芯片。\n做芯片里面最贵的成本之一就是流片。\n你可以认为流片就类似于软件的编译，仿真，把它跑起来，看看输出，看看效果。\n流片的成本对我们来说很贵，因为我们是通过人家去做这件事，一次也许几十万，十几年前就这么贵了。\n基本上你可以认为流个三次都不成功，这事就黄了。\n可是你要知道，对方的企业不需要付这笔费用。比如intel自己，它可以自己流片，那对外收费和对内，肯定是不一个价。\n做过软件的都知道，软件其实是调出来的。因为你错了可以试，错了可以试，允许试错的机会多，开发周期就短。\n我们的人反正996，加班从来不是问题。只要试错没有成本，那其他的都能靠人的意志来克服。\n所以我一直说我们最大的竞争力是有第一流的员工，钱不够的时候，都拿人去顶。\n但芯片部门，他们面对的最大的问题就是成本问题。他试一次30万，你想想，周期很难不长。因为他不敢使劲的试，他得琢磨着万无一失了，才流一次。\n这么高的试错成本就极大的限制了我们不怕996，不怕加班出差的优势。\n这是我们面对的第二个问题。\n第三个是什么呢？主要是市场。\n用国产芯片还没有成为市场的主流选择，尤其是高端的领域，比如手机，服务器之类的。\n我们说做任何东西，无论是芯片还是软件，它主要的成本是研发。\n研发这东西，用的人少，它就是天价，用的人多了，那成本就忽略不计。\n大家都不买单，都不用，那国产芯片很难得到市场的正反馈，它的发展就受到制约。\n我给你举个例子。\n很多人对国货没啥信心，这现象很普遍。\n以前我们创业被收购的时候，在收我们的民企集团副总裁的办公室里，有一天就聊了一个笑话。\n那哥们说，前几天他去和甲方领导开会。\n对方翻来覆去的就是思科好，思科好，思科啥都好。\n他是乙方嘛，也没法反驳，耐心的听了一上午，憋了一肚子气，但其实觉得吧，这事都没法说。\n就像有个外行，跟你面前反复的说，宝马好，宝马好，宝马的自行车都好。\n你能说他啥呢，你说宝马的汽车好，我也就认了，你说宝马的自行车都好，不是SB是什么呢？\n我们自己确实很多时候，对国货有偏见，尤其发生在中老年身上，偏偏他们又在甲方里正当家。\n50后，60后们，经历过贫穷、落后。所以有时候，难免形成了惯性思维，拿老眼光看人，觉得洋人啥都好。\n这实际上给我们民企产品的招标中，带来很多不必要的歧视。\n所幸华为是个很有钱的公司， 可以脱离市场的反馈，自己每年给海思充分的研发资金。\n海思能卖出去的，那最好，你卖不出去的部分，也给你钱，让你继续研发。\n你看，这不就派上用场了么。\n但实际上，更好的办法是什么？\n是我们自己的甲方，真的要摒弃老眼光，这世上哪个国家都是扶植自家企业的，你老是迷恋外企，是很愚蠢的。\n我们来分析下这三个问题。\n前两个问题，实际上，只有砸钱，耗时，没有办法取巧。\n我们在过去的十几年里，感受不到人家找茬。\n比如苹果可以用高通最新的芯片，华为也可以。那就可以形成一个维度上的竞争。\n那如果今后在这个领域里不公平，最初你一定会觉得压抑。有可能你的芯片需要追一追，这是没法子的事。\n但这个问题只有需求到了，才能解决。\n就像海思总裁说的那番话，他在家里磨了十年剑，你老是不翻脸，那我坐冷板凳也很憋屈，你不给我上的机会嘛。\n技术这东西，得有市场，有市场，它才能进入自我磨砺的正循环。\n很多人可能觉得为啥我们不能提早布局这个。\n我曾经写过一篇文章，聊过十年前，我在母校开会。当时的主讲是日本教授坂村健，他如今已经号称全球物联网之父了。\n当初在那个小范围的会议上，他除了介绍自己那个在日本研究了25年的TRON操作系统之外，全程都在警告国内同行，告诉大家：不要炒房了，要多花时间在芯片和操作系统上，老美早晚来找茬，因为日本经历过。\n">
+<title>美国的限制为啥会让国产芯片迎来春天</title>
+
+<link rel='canonical' href='http://localhost:1313/memory-archives/20190518%E7%BE%8E%E5%9B%BD%E7%9A%84%E9%99%90%E5%88%B6%E4%B8%BA%E5%95%A5%E4%BC%9A%E8%AE%A9%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E8%BF%8E%E6%9D%A5%E6%98%A5%E5%A4%A9/'>
+
+<link rel="stylesheet" href="/scss/style.min.6a692fd055deae459f2a9767f57f3855ba80cafd5041317f24f7360f6ca47cdf.css"><meta property='og:title' content="美国的限制为啥会让国产芯片迎来春天">
+<meta property='og:description' content="\n美国的限制，为啥会让国产芯片迎来春天 原创 碧树西风 记忆承载 我们来解读一期科技类的话题，海思总裁昨天的公开信，我们小号转发了。\n可能很多人不一定有完全看懂。\n海思实际上是华为的芯片部门，很多外行老以为我们没芯片，这个理解是不准确的。\n我们有国产芯片，而且挺多，紫光，海思，中芯，长电，中兴微电等等，就不列举了。\n我第二家公司就是做芯片的，我呆过两家做芯片的企业，我自己是一个操作系统工程师出身的投资人。\n我们说硬件需要芯片外加电路板才能跑起来，就像软件需要操作系统，外加一堆驱动，上层应用才能跑起来，是一个道理。\n我研二的时候在第一家公司实习，就是给NPU写操作系统的。CPU应该都听过，NPU对应于CPU，就是一种网络处理器专用的芯片。\n后来到第二家公司，我负责自主芯片对应的linux平台。比如内核，网络，文件系统，等等都是我负责的。\n因为我就是干这个出身的，所以，海思的那封信，我的理解可能和其它行业的人不太一样。\n严格意义上讲，我们缺的不是芯片，而是三件事。\n第一件事是IP核。\n你要知道芯片它是一个整体，它内部还有芯片的芯片，就比如你基于ARM要做一款SOC的芯片。SOC就是系统级芯片，你可以认为它集中了很多能力与一体。\n比如计算能力，解码能力，可能还有其它，比如你把网络的MAC集成进去，都可以。\n那这里面更核心的是IP核，它可能来自，例如ARM公司等等。\n这就意味着，你每做一款芯片，你每卖出去一颗SOC级的芯片，你都要向对方缴纳一定的费用。\n我们缺这个。严格的说，也不是没有IP核，只是同类的，可能落后一些，因为技术这东西，它做着做着，就公开了。你迟早都会有。\n所以你也可以看出来老美急着针对我们是有道理的。\n技术这东西是有上限的，摩尔定律不是永恒的，一旦作为领跑者，他们被上限封住了前进的道路。那后面被我们追上只是时间问题。\n所以，他们会很着急的，反过来封堵我们。\n第二个呢，我们缺流片的工艺。\n我读研的时候念的专业是电路与系统，按说这个专业毕业了就该做芯片。\n做芯片里面最贵的成本之一就是流片。\n你可以认为流片就类似于软件的编译，仿真，把它跑起来，看看输出，看看效果。\n流片的成本对我们来说很贵，因为我们是通过人家去做这件事，一次也许几十万，十几年前就这么贵了。\n基本上你可以认为流个三次都不成功，这事就黄了。\n可是你要知道，对方的企业不需要付这笔费用。比如intel自己，它可以自己流片，那对外收费和对内，肯定是不一个价。\n做过软件的都知道，软件其实是调出来的。因为你错了可以试，错了可以试，允许试错的机会多，开发周期就短。\n我们的人反正996，加班从来不是问题。只要试错没有成本，那其他的都能靠人的意志来克服。\n所以我一直说我们最大的竞争力是有第一流的员工，钱不够的时候，都拿人去顶。\n但芯片部门，他们面对的最大的问题就是成本问题。他试一次30万，你想想，周期很难不长。因为他不敢使劲的试，他得琢磨着万无一失了，才流一次。\n这么高的试错成本就极大的限制了我们不怕996，不怕加班出差的优势。\n这是我们面对的第二个问题。\n第三个是什么呢？主要是市场。\n用国产芯片还没有成为市场的主流选择，尤其是高端的领域，比如手机，服务器之类的。\n我们说做任何东西，无论是芯片还是软件，它主要的成本是研发。\n研发这东西，用的人少，它就是天价，用的人多了，那成本就忽略不计。\n大家都不买单，都不用，那国产芯片很难得到市场的正反馈，它的发展就受到制约。\n我给你举个例子。\n很多人对国货没啥信心，这现象很普遍。\n以前我们创业被收购的时候，在收我们的民企集团副总裁的办公室里，有一天就聊了一个笑话。\n那哥们说，前几天他去和甲方领导开会。\n对方翻来覆去的就是思科好，思科好，思科啥都好。\n他是乙方嘛，也没法反驳，耐心的听了一上午，憋了一肚子气，但其实觉得吧，这事都没法说。\n就像有个外行，跟你面前反复的说，宝马好，宝马好，宝马的自行车都好。\n你能说他啥呢，你说宝马的汽车好，我也就认了，你说宝马的自行车都好，不是SB是什么呢？\n我们自己确实很多时候，对国货有偏见，尤其发生在中老年身上，偏偏他们又在甲方里正当家。\n50后，60后们，经历过贫穷、落后。所以有时候，难免形成了惯性思维，拿老眼光看人，觉得洋人啥都好。\n这实际上给我们民企产品的招标中，带来很多不必要的歧视。\n所幸华为是个很有钱的公司， 可以脱离市场的反馈，自己每年给海思充分的研发资金。\n海思能卖出去的，那最好，你卖不出去的部分，也给你钱，让你继续研发。\n你看，这不就派上用场了么。\n但实际上，更好的办法是什么？\n是我们自己的甲方，真的要摒弃老眼光，这世上哪个国家都是扶植自家企业的，你老是迷恋外企，是很愚蠢的。\n我们来分析下这三个问题。\n前两个问题，实际上，只有砸钱，耗时，没有办法取巧。\n我们在过去的十几年里，感受不到人家找茬。\n比如苹果可以用高通最新的芯片，华为也可以。那就可以形成一个维度上的竞争。\n那如果今后在这个领域里不公平，最初你一定会觉得压抑。有可能你的芯片需要追一追，这是没法子的事。\n但这个问题只有需求到了，才能解决。\n就像海思总裁说的那番话，他在家里磨了十年剑，你老是不翻脸，那我坐冷板凳也很憋屈，你不给我上的机会嘛。\n技术这东西，得有市场，有市场，它才能进入自我磨砺的正循环。\n很多人可能觉得为啥我们不能提早布局这个。\n我曾经写过一篇文章，聊过十年前，我在母校开会。当时的主讲是日本教授坂村健，他如今已经号称全球物联网之父了。\n当初在那个小范围的会议上，他除了介绍自己那个在日本研究了25年的TRON操作系统之外，全程都在警告国内同行，告诉大家：不要炒房了，要多花时间在芯片和操作系统上，老美早晚来找茬，因为日本经历过。\n">
+<meta property='og:url' content='http://localhost:1313/memory-archives/20190518%E7%BE%8E%E5%9B%BD%E7%9A%84%E9%99%90%E5%88%B6%E4%B8%BA%E5%95%A5%E4%BC%9A%E8%AE%A9%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E8%BF%8E%E6%9D%A5%E6%98%A5%E5%A4%A9/'>
+<meta property='og:site_name' content='芊墨的个人博客'>
+<meta property='og:type' content='article'><meta property='article:section' content='Memory-Archives' /><meta property='article:published_time' content='2019-05-18T12:00:00&#43;08:00'/><meta property='article:modified_time' content='2019-05-18T12:00:00&#43;08:00'/>
+<meta name="twitter:title" content="美国的限制为啥会让国产芯片迎来春天">
+<meta name="twitter:description" content="\n美国的限制，为啥会让国产芯片迎来春天 原创 碧树西风 记忆承载 我们来解读一期科技类的话题，海思总裁昨天的公开信，我们小号转发了。\n可能很多人不一定有完全看懂。\n海思实际上是华为的芯片部门，很多外行老以为我们没芯片，这个理解是不准确的。\n我们有国产芯片，而且挺多，紫光，海思，中芯，长电，中兴微电等等，就不列举了。\n我第二家公司就是做芯片的，我呆过两家做芯片的企业，我自己是一个操作系统工程师出身的投资人。\n我们说硬件需要芯片外加电路板才能跑起来，就像软件需要操作系统，外加一堆驱动，上层应用才能跑起来，是一个道理。\n我研二的时候在第一家公司实习，就是给NPU写操作系统的。CPU应该都听过，NPU对应于CPU，就是一种网络处理器专用的芯片。\n后来到第二家公司，我负责自主芯片对应的linux平台。比如内核，网络，文件系统，等等都是我负责的。\n因为我就是干这个出身的，所以，海思的那封信，我的理解可能和其它行业的人不太一样。\n严格意义上讲，我们缺的不是芯片，而是三件事。\n第一件事是IP核。\n你要知道芯片它是一个整体，它内部还有芯片的芯片，就比如你基于ARM要做一款SOC的芯片。SOC就是系统级芯片，你可以认为它集中了很多能力与一体。\n比如计算能力，解码能力，可能还有其它，比如你把网络的MAC集成进去，都可以。\n那这里面更核心的是IP核，它可能来自，例如ARM公司等等。\n这就意味着，你每做一款芯片，你每卖出去一颗SOC级的芯片，你都要向对方缴纳一定的费用。\n我们缺这个。严格的说，也不是没有IP核，只是同类的，可能落后一些，因为技术这东西，它做着做着，就公开了。你迟早都会有。\n所以你也可以看出来老美急着针对我们是有道理的。\n技术这东西是有上限的，摩尔定律不是永恒的，一旦作为领跑者，他们被上限封住了前进的道路。那后面被我们追上只是时间问题。\n所以，他们会很着急的，反过来封堵我们。\n第二个呢，我们缺流片的工艺。\n我读研的时候念的专业是电路与系统，按说这个专业毕业了就该做芯片。\n做芯片里面最贵的成本之一就是流片。\n你可以认为流片就类似于软件的编译，仿真，把它跑起来，看看输出，看看效果。\n流片的成本对我们来说很贵，因为我们是通过人家去做这件事，一次也许几十万，十几年前就这么贵了。\n基本上你可以认为流个三次都不成功，这事就黄了。\n可是你要知道，对方的企业不需要付这笔费用。比如intel自己，它可以自己流片，那对外收费和对内，肯定是不一个价。\n做过软件的都知道，软件其实是调出来的。因为你错了可以试，错了可以试，允许试错的机会多，开发周期就短。\n我们的人反正996，加班从来不是问题。只要试错没有成本，那其他的都能靠人的意志来克服。\n所以我一直说我们最大的竞争力是有第一流的员工，钱不够的时候，都拿人去顶。\n但芯片部门，他们面对的最大的问题就是成本问题。他试一次30万，你想想，周期很难不长。因为他不敢使劲的试，他得琢磨着万无一失了，才流一次。\n这么高的试错成本就极大的限制了我们不怕996，不怕加班出差的优势。\n这是我们面对的第二个问题。\n第三个是什么呢？主要是市场。\n用国产芯片还没有成为市场的主流选择，尤其是高端的领域，比如手机，服务器之类的。\n我们说做任何东西，无论是芯片还是软件，它主要的成本是研发。\n研发这东西，用的人少，它就是天价，用的人多了，那成本就忽略不计。\n大家都不买单，都不用，那国产芯片很难得到市场的正反馈，它的发展就受到制约。\n我给你举个例子。\n很多人对国货没啥信心，这现象很普遍。\n以前我们创业被收购的时候，在收我们的民企集团副总裁的办公室里，有一天就聊了一个笑话。\n那哥们说，前几天他去和甲方领导开会。\n对方翻来覆去的就是思科好，思科好，思科啥都好。\n他是乙方嘛，也没法反驳，耐心的听了一上午，憋了一肚子气，但其实觉得吧，这事都没法说。\n就像有个外行，跟你面前反复的说，宝马好，宝马好，宝马的自行车都好。\n你能说他啥呢，你说宝马的汽车好，我也就认了，你说宝马的自行车都好，不是SB是什么呢？\n我们自己确实很多时候，对国货有偏见，尤其发生在中老年身上，偏偏他们又在甲方里正当家。\n50后，60后们，经历过贫穷、落后。所以有时候，难免形成了惯性思维，拿老眼光看人，觉得洋人啥都好。\n这实际上给我们民企产品的招标中，带来很多不必要的歧视。\n所幸华为是个很有钱的公司， 可以脱离市场的反馈，自己每年给海思充分的研发资金。\n海思能卖出去的，那最好，你卖不出去的部分，也给你钱，让你继续研发。\n你看，这不就派上用场了么。\n但实际上，更好的办法是什么？\n是我们自己的甲方，真的要摒弃老眼光，这世上哪个国家都是扶植自家企业的，你老是迷恋外企，是很愚蠢的。\n我们来分析下这三个问题。\n前两个问题，实际上，只有砸钱，耗时，没有办法取巧。\n我们在过去的十几年里，感受不到人家找茬。\n比如苹果可以用高通最新的芯片，华为也可以。那就可以形成一个维度上的竞争。\n那如果今后在这个领域里不公平，最初你一定会觉得压抑。有可能你的芯片需要追一追，这是没法子的事。\n但这个问题只有需求到了，才能解决。\n就像海思总裁说的那番话，他在家里磨了十年剑，你老是不翻脸，那我坐冷板凳也很憋屈，你不给我上的机会嘛。\n技术这东西，得有市场，有市场，它才能进入自我磨砺的正循环。\n很多人可能觉得为啥我们不能提早布局这个。\n我曾经写过一篇文章，聊过十年前，我在母校开会。当时的主讲是日本教授坂村健，他如今已经号称全球物联网之父了。\n当初在那个小范围的会议上，他除了介绍自己那个在日本研究了25年的TRON操作系统之外，全程都在警告国内同行，告诉大家：不要炒房了，要多花时间在芯片和操作系统上，老美早晚来找茬，因为日本经历过。\n">
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column compact"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="Toggle Menu">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+            
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">芊墨的个人博客</a></h1>
+            <h2 class="site-description">记忆承载</h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>首页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/memory-archives/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>记忆承载</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/%E8%AF%B7%E8%BE%A9/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
+  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
+</svg>
+
+
+
+                
+                <span>请辩</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/archives/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>归档</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/search/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>搜索</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span>Dark Mode</span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            <a href="/categories/%E8%AE%B0%E5%BF%86%E6%89%BF%E8%BD%BD/" >
+                记忆承载
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/memory-archives/20190518%E7%BE%8E%E5%9B%BD%E7%9A%84%E9%99%90%E5%88%B6%E4%B8%BA%E5%95%A5%E4%BC%9A%E8%AE%A9%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E8%BF%8E%E6%9D%A5%E6%98%A5%E5%A4%A9/">美国的限制为啥会让国产芯片迎来春天</a>
+        </h2>
+    
+        
+    </div>
+
+    
+    
+    
+    
+    <footer class="article-time">
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                <time class="article-time--published">May 18, 2019</time>
+            </div>
+        
+
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                <time class="article-time--reading">
+                    1 minute read
+                </time>
+            </div>
+        
+    </footer>
+    
+
+    
+</div>
+
+</header>
+
+    <section class="article-content">
+    
+    
+    <p><img src="https://mmbiz.qlogo.cn/mmbiz_jpg/VToK8ByghCgBvWqss5ia1Qz6KIl4NGCtvVKkxrSWdDhQAL3UMUQPDXnZzdYwkMdUIWdWTjzMTcOeeVfQxVoibP5Q/0?wx_fmt=jpeg"
+	
+	
+	
+	loading="lazy"
+	
+		alt="cover_image"
+	
+	
+></p>
+<h1 id="美国的限制为啥会让国产芯片迎来春天">美国的限制，为啥会让国产芯片迎来春天
+</h1><p>原创  碧树西风  <a class="link" href="javascript:void%5c%280%5c%29;" > 记忆承载 </a></p>
+<hr>
+<p>我们来解读一期科技类的话题，海思总裁昨天的公开信，我们小号转发了。</p>
+<p>可能很多人不一定有完全看懂。</p>
+<p>海思实际上是华为的芯片部门，很多外行老以为我们没芯片，这个理解是不准确的。</p>
+<p>我们有国产芯片，而且挺多，紫光，海思，中芯，长电，中兴微电等等，就不列举了。</p>
+<p>我第二家公司就是做芯片的，我呆过两家做芯片的企业，我自己是一个操作系统工程师出身的投资人。</p>
+<p>我们说硬件需要芯片外加电路板才能跑起来，就像软件需要操作系统，外加一堆驱动，上层应用才能跑起来，是一个道理。</p>
+<p>我研二的时候在第一家公司实习，就是给NPU写操作系统的。CPU应该都听过，NPU对应于CPU，就是一种网络处理器专用的芯片。</p>
+<p>后来到第二家公司，我负责自主芯片对应的linux平台。比如内核，网络，文件系统，等等都是我负责的。</p>
+<p>因为我就是干这个出身的，所以，海思的那封信，我的理解可能和其它行业的人不太一样。</p>
+<p>严格意义上讲，我们缺的不是芯片，而是三件事。</p>
+<p><strong>第一件事是IP核。</strong></p>
+<p>你要知道芯片它是一个整体，它内部还有芯片的芯片，就比如你基于ARM要做一款SOC的芯片。SOC就是系统级芯片，你可以认为它集中了很多能力与一体。</p>
+<p>比如计算能力，解码能力，可能还有其它，比如你把网络的MAC集成进去，都可以。</p>
+<p>那这里面更核心的是IP核，它可能来自，例如ARM公司等等。</p>
+<p>这就意味着，你每做一款芯片，你每卖出去一颗SOC级的芯片，你都要向对方缴纳一定的费用。</p>
+<p>我们缺这个。严格的说，也不是没有IP核，只是同类的，可能落后一些，因为技术这东西，它做着做着，就公开了。你迟早都会有。</p>
+<p>所以你也可以看出来老美急着针对我们是有道理的。</p>
+<p>技术这东西是有上限的，摩尔定律不是永恒的，一旦作为领跑者，他们被上限封住了前进的道路。那后面被我们追上只是时间问题。</p>
+<p>所以，他们会很着急的，反过来封堵我们。</p>
+<p><strong>第二个呢，我们缺流片的工艺。</strong></p>
+<p>我读研的时候念的专业是电路与系统，按说这个专业毕业了就该做芯片。</p>
+<p>做芯片里面最贵的成本之一就是流片。</p>
+<p>你可以认为流片就类似于软件的编译，仿真，把它跑起来，看看输出，看看效果。</p>
+<p>流片的成本对我们来说很贵，因为我们是通过人家去做这件事，一次也许几十万，十几年前就这么贵了。</p>
+<p>基本上你可以认为流个三次都不成功，这事就黄了。</p>
+<p>可是你要知道，对方的企业不需要付这笔费用。比如intel自己，它可以自己流片，那对外收费和对内，肯定是不一个价。</p>
+<p>做过软件的都知道，软件其实是调出来的。因为你错了可以试，错了可以试，允许试错的机会多，开发周期就短。</p>
+<p>我们的人反正996，加班从来不是问题。只要试错没有成本，那其他的都能靠人的意志来克服。</p>
+<p>所以我一直说我们最大的竞争力是有第一流的员工，钱不够的时候，都拿人去顶。</p>
+<p>但芯片部门，他们面对的最大的问题就是成本问题。他试一次30万，你想想，周期很难不长。因为他不敢使劲的试，他得琢磨着万无一失了，才流一次。</p>
+<p>这么高的试错成本就极大的限制了我们不怕996，不怕加班出差的优势。</p>
+<p>这是我们面对的第二个问题。</p>
+<p><strong>第三个是什么呢？主要是市场。</strong></p>
+<p>用国产芯片还没有成为市场的主流选择，尤其是高端的领域，比如手机，服务器之类的。</p>
+<p>我们说做任何东西，无论是芯片还是软件，它主要的成本是研发。</p>
+<p>研发这东西，用的人少，它就是天价，用的人多了，那成本就忽略不计。</p>
+<p>大家都不买单，都不用，那国产芯片很难得到市场的正反馈，它的发展就受到制约。</p>
+<p>我给你举个例子。</p>
+<p>很多人对国货没啥信心，这现象很普遍。</p>
+<p>以前我们创业被收购的时候，在收我们的民企集团副总裁的办公室里，有一天就聊了一个笑话。</p>
+<p>那哥们说，前几天他去和甲方领导开会。</p>
+<p>对方翻来覆去的就是思科好，思科好，思科啥都好。</p>
+<p>他是乙方嘛，也没法反驳，耐心的听了一上午，憋了一肚子气，但其实觉得吧，这事都没法说。</p>
+<p>就像有个外行，跟你面前反复的说，宝马好，宝马好，宝马的自行车都好。</p>
+<p>你能说他啥呢，你说宝马的汽车好，我也就认了，你说宝马的自行车都好，不是SB是什么呢？</p>
+<p>我们自己确实很多时候，对国货有偏见，尤其发生在中老年身上，偏偏他们又在甲方里正当家。</p>
+<p>50后，60后们，经历过贫穷、落后。所以有时候，难免形成了惯性思维，拿老眼光看人，觉得洋人啥都好。</p>
+<p>这实际上给我们民企产品的招标中，带来很多不必要的歧视。</p>
+<p>所幸华为是个很有钱的公司，  可以脱离市场的反馈，自己每年给海思充分的研发资金。</p>
+<p>海思能卖出去的，那最好，你卖不出去的部分，也给你钱，让你继续研发。</p>
+<p>你看，这不就派上用场了么。</p>
+<p>但实际上，更好的办法是什么？</p>
+<p>是我们自己的甲方，真的要摒弃老眼光，这世上哪个国家都是扶植自家企业的，你老是迷恋外企，是很愚蠢的。</p>
+<p>我们来分析下这三个问题。</p>
+<p>前两个问题，实际上，只有砸钱，耗时，没有办法取巧。</p>
+<p>我们在过去的十几年里，感受不到人家找茬。</p>
+<p>比如苹果可以用高通最新的芯片，华为也可以。那就可以形成一个维度上的竞争。</p>
+<p>那如果今后在这个领域里不公平，最初你一定会觉得压抑。有可能你的芯片需要追一追，这是没法子的事。</p>
+<p>但这个问题只有需求到了，才能解决。</p>
+<p>就像海思总裁说的那番话，他在家里磨了十年剑，你老是不翻脸，那我坐冷板凳也很憋屈，你不给我上的机会嘛。</p>
+<p>技术这东西，得有市场，有市场，它才能进入自我磨砺的正循环。</p>
+<p>很多人可能觉得为啥我们不能提早布局这个。</p>
+<p>我曾经写过一篇文章，聊过十年前，我在母校开会。当时的主讲是日本教授坂村健，他如今已经号称全球物联网之父了。</p>
+<p>当初在那个小范围的会议上，他除了介绍自己那个在日本研究了25年的TRON操作系统之外，全程都在警告国内同行，告诉大家：不要炒房了，要多花时间在芯片和操作系统上，老美早晚来找茬，因为日本经历过。</p>
+<p>他的这个建议，要分拆成两部分来看。</p>
+<p>第一个问题是老美要找你掐架，大家都认可。但具体什么时候掐，大家当年是没数的。</p>
+<p>你知道5年后，还是10年后么？其实不知道。</p>
+<p>说实话没人知道我们发展这么快，真的是想不到。</p>
+<p>没人知道我们这么猛，在这么短时间里，就在全球市场取得这么大的市场份额，以至于老美如此紧张。</p>
+<p>这件事的速度确实超出所有人的想象，包括业内人士。</p>
+<p>说白了，竞争到来的太快，蜜月期结束的太快，这是一个问题。</p>
+<p>提前准备这件事，你动手太早，很多钱都是打水漂的。</p>
+<p>就像备胎，备胎也是要花钱去养的，华为能养，是因为他有钱。</p>
+<p>但不是所有企业都有钱。</p>
+<p>第二个问题他的警告是对的。</p>
+<p>房地产确实不是什么好鸟。它的兴盛是以其它行业的利益损失换来的。</p>
+<p>我给你举个例子。</p>
+<p>十几年前，我的月薪还不到1万块的时候，和Z，就是我曾经的上司，现在也是我们读者之一，聊天。</p>
+<p>我说了一堆的问题，各种不如意，都是技术上的。</p>
+<p>按说照以往，大家就沿着这个思路讨论下去了，那天也不知道他怎么了，忽然诡异的笑了一下。</p>
+<p>问了我一句：“假如一个月给你十万块，你说的那些，还是问题么？”</p>
+<p>我没想过能挣那么多，懵了。忽然一想，也是呀，要是给我们每个人每个月十万块，别说当下的问题不是问题，把ARM，高通，Intel，打包一起干翻，我们都有信心。</p>
+<p>你看到了，很多事情说白了就是资源没砸够，砸够了，方法总比问题多。</p>
+<p>但你要注意，从这里就开始跟房地产有关系了。</p>
+<p>当年的十万可不是今天的十万，如果按照房价折算，那时候的十万抵得上今天八十万。</p>
+<p>你放在今天，给一线员工月薪80万、年薪千万，那也是不可想象的，投行也做不到。</p>
+<p>事实上，今天大部分国内芯片研发类企业的平均年薪在60万到80万之间，如果加上生产、制造会被拉的更低。</p>
+<p>你要知道这个平均是把高管们动辄千万的薪水也平均进去了，所以研发类员工拿到的是比下限，也就是比60万还要低的。</p>
+<p>这个薪水实际上在今天的购买力并不足以吸引一流人才，一流人才们都在互联网，金融，或者房地产之类，能赚快钱的行业里。</p>
+<p>我当年做芯片的小伙伴们，如今很多都在上述行业。</p>
+<p>你看我自己就是做投资的，我们还有昔日做芯片的工程师，后来开设私募基金，甚至有人后来做了风水大师的都有。</p>
+<p>由此可见风水大师也很赚钱。</p>
+<p>任何一个行业的兴盛，靠的都是砸钱。就像如果老百姓都这么喜欢去烧香，那一流人才们也不得不去庙里当大师。</p>
+<p>有很多人会讲理想，大体的意思就是希望别人发扬什么精神，放着钱不赚，要坚持做备胎，做个好备胎。</p>
+<p>这些人往往没有阅历。</p>
+<p>如果你真的带过队伍，就会明白，有战斗力的研发团队都是用银子喂饱的，没有第二种办法。</p>
+<p>你带5个人，带着5个富二代，可以去讲理想，但如果你带着500个人，500个普通人，那我说的就是唯一的办法。</p>
+<p>员工就这样，你喂他吃肉，他就是狼，你喂他吃草，他就是羊。</p>
+<p>所以如果你想明白我说的这个薪水问题，就知道，十年前是个黄金时期。</p>
+<p>因为那时候，大家胃口还不大，你不需要多少钱就能激励人。</p>
+<p>十几年前，年薪百万是个大数字，一年就能买房，确实能激励人。如今年薪百万只是个不咸不淡的数字，三年也付不了首付，不足以激励人。</p>
+<p>你不可能长期给一线员工动辄几百万的年薪，那你的成本受不了。</p>
+<p>可你不给这么多，面对动辄上千万的房子，他们也很难有激情。</p>
+<p>说白了，房地产把所有行业的成本一下子拉高了，把所有员工的胃口也一下子吊高了。</p>
+<p>所幸这个问题上面看的非常清楚，所以坚持房住不炒。我想后面会处理的更好。</p>
+<p>危机危机，其实危中有机，美国打压你，反而让国产芯片得到了前所未有的重视，也给了你一个被市场接纳的机会。</p>
+<p>假以时日，在核心技术领域里投入足够多的资源，让第一流的人才愿意流向这些领域。</p>
+<p>那美国对我们采取的各种限制，其实反而会让国产芯片，迎来春天。</p>
+<p>预览时标签不可点</p>
+<p>微信扫一扫<br>
+关注该公众号</p>
+<p>微信扫一扫<br>
+使用小程序</p>
+<hr>
+<hr>
+<hr>
+<p>×  分析</p>
+<p>__</p>
+<p><img src="http://mmbiz.qpic.cn/mmbiz_png/VToK8ByghCjMMpooWiaxXMicwibNYdHRtPcCh8RLMCbPsawGa3Iky2ic4LzmG1Zb45ia1PLCUNzFvib9Tfpa9v2VkMgg/0?wx_fmt=png"
+	
+	
+	
+	loading="lazy"
+	
+		alt="作者头像"
+	
+	
+></p>
+<p>微信扫一扫可打开此内容，<br>
+使用完整服务</p>
+<p>：  ，  ，  ，  ，  ，  ，  ，  ，  ，  ，  ，  ，  。  视频  小程序  赞  ，轻点两下取消赞  在看  ，轻点两下取消在看
+分享  留言  收藏  听过</p>
+
+</section>
+
+
+    <footer class="article-footer">
+    
+
+    
+    <section class="article-copyright">
+        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <path d="M14.5 9a3.5 4 0 1 0 0 6" />
+</svg>
+
+
+
+        <span>Licensed under CC BY-NC-SA 4.0</span>
+    </section>
+    </footer>
+
+
+    
+        <link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI&#43;WdtXRGWt2kTvGFasHpSy3SV"crossorigin="anonymous"
+            ><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG&#43;vnGctmUb0ZY0l8"crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"integrity="sha384-&#43;VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4&#43;/RRE05"crossorigin="anonymous"
+                defer
+                >
+            </script><script>
+    window.addEventListener("DOMContentLoaded", () => {
+	const mainArticleElement = document.querySelector(".main-article");
+        renderMathInElement(mainArticleElement, {
+            delimiters: [
+                { left: "$$", right: "$$", display: true },
+                { left: "$", right: "$", display: false },
+                { left: "\\(", right: "\\)", display: false },
+                { left: "\\[", right: "\\]", display: true }
+            ],
+            ignoredClasses: ["gist"]
+        });})
+</script>
+
+    
+</article>
+
+    
+
+    
+
+     
+    
+        
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+        2025 芊墨的个人博客
+    </section>
+    
+    <section class="powerby">
+        
+            © 2025 李芊墨 <br/>
+        Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.31.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+    </section>
+</footer>
+
+
+    
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+    
+    <div class="pswp__bg"></div>
+
+    
+    <div class="pswp__scroll-wrap">
+
+        
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        
+        <div class="pswp__ui pswp__ui--hidden">
+
+            <div class="pswp__top-bar">
+
+                
+
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                
+                
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
+                defer
+                >
+            </script><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
+            ><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
+            >
+
+            </main>
+        </div>
+        <script 
+                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
+                
+                >
+            </script><script type="text/javascript" src="/ts/main.b5f500271a2278a799c8f8ff0a0ef390c6e88f2033d6f6565967fea97832a96e.js" defer></script>
+<script>
+    (function () {
+        const customFont = document.createElement('link');
+        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+
+        customFont.type = "text/css";
+        customFont.rel = "stylesheet";
+
+        document.head.appendChild(customFont);
+    }());
+</script>
+
+    </body>
+</html>

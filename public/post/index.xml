@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Posts on 芊墨的个人博客</title>
+        <link>http://localhost:1313/post/</link>
+        <description>Recent content in Posts on 芊墨的个人博客</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Fri, 17 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/post/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>测试文章</title>
+        <link>http://localhost:1313/post/test-post/</link>
+        <pubDate>Fri, 17 Oct 2025 00:00:00 +0000</pubDate>
+        
+        <guid>http://localhost:1313/post/test-post/</guid>
+        <description>&lt;p&gt;这是我的测试文章内容。&lt;/p&gt;
+&lt;h2 id=&#34;二级标题&#34;&gt;二级标题
+&lt;/h2&gt;&lt;p&gt;测试段落文字。&lt;/p&gt;
+&lt;h3 id=&#34;三级标题&#34;&gt;三级标题
+&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;列表项 1&lt;/li&gt;
+&lt;li&gt;列表项 2&lt;/li&gt;
+&lt;li&gt;列表项 3&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+        </item>
+        
+    </channel>
+</rss>

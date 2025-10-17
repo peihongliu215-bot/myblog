@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr">
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="\n并不是所有行业都是卷王胜出的 原创 碧树西风 记忆承载 我们聊过一期， 年轻人把成都卷成了另一个后厂村。 有读者问我，是不是只有卷王，才有一线生机，或者说，才是职场里唯一正确的道路？\n有人这么想问题，可能是受到我的影响，我本人是卷王类型的。\n我曾经讲过一段职场案例，在第二家公司的时候，我是负责内核的软件工程师。那么我入职几个月之后就和一位新来的同事合伙，架空了原部门经理，成立了软件架构部，接管了全公司的软件，成了架构师。\n我们这个所谓新的软件架构最重要的工作是什么？就是横插在应用与驱动之间。\n当然，这不是传统意义上的中间件。\n我们深度嵌入驱动当中，也深度嵌入应用当中。我们试图把所有复杂的逻辑调用全部由架构师写好。这样使得写驱动的人，不需要有全局观，他实际上就是配寄存器和调试的。同样使得写应用的人就是负责一些简单的接口调用组合。\n这么做的目的很简单，从上到下整个软件全通，上能对接产品经理，下能对接芯片，只需要几个架构师掌握全局就可以了。\n其余的人，无论是写应用调用的，是白盒测试的，还是配寄存器的，都可以招一些便宜的，经验不丰富的人来，降低成本的同时降低对核心员工的依赖度。\n你看到了，我还是个工程师的时候就表现出非常强的资本家的嘴脸，不过你要注意，当年我参与推动这种技术演变，对我个人来说，所得甚少。并不是说我做了工贼，背叛了自己的阶级，就能得到股票，不可能的。\n我说过很多次，老板不会给你任何奖励，他只会在被迫的情况下给你。所谓你的价值取决于你还能做什么，而不是你做过什么。\n相反，长期来看，我这么干等于自己给自己掘墓，将来如果某一天我被裁，恐怕就是自己埋下的伏笔。\n只不过我不在乎，因为我从来也没有想过要打工一辈子。既然打工只是做实验，那么我当然不在乎自己的长期饭碗了。\n我那么做的核心出发点，出自我的自我定位。每个人的自我定位是不同的，每个人的人生规划也是不同的。\n来问这个问题的读者，他们实际上是站在我就是要一辈子给人打工的前提下，来判断卷是不是能够让自己利益最大化的出路。\n答案显然是否定的。\n卷，到底是不是最优策略，和什么有关？和你身处的这个行业的这个分支领域的生态结构有关。\n我又一次提到了这个词儿，生态结构。 职场是个非常复杂的生态结构，你必须解剖他，否则得出的结论都是似是而非的。\n就比如我曾经做过的这份差事，操作系统开发，驱动开发，这个属于什么大类呢？属于嵌入式开发。\n你把软件开发可以分成两大类，应用开发，嵌入式开发。\n这种分类很粗，我只是为了通过一个案例让读者理解生态位，实际上应用开发本身还可以分，多了去。\n我们今天对比的就是应用开发和嵌入式开发。\n一般来讲，应用开发面对的是什么？是客户。就像你用一个软件，直接接触的都是UI界面，你不可能接触到底层的驱动。\n那么做底层驱动的人，他的客户是什么？是应用开发者，也就是调用他接口的人。\n**客户不同，生态就不同。\n**\n我们想一想，老板对应用开发工程师的要求是什么？\n是做出来的界面好用，开发周期短，BUG少，是这些对吧？\n界面好用意味着客户粘滞度高，会被留下；开发周期短意味着自己的产品先上市，可以与竞争对手打个时间差；BUG少意味着投诉少，新客户转化为老客户的转化率高。\n在这样一个要求下，你想从一众应用软件工程师里面脱颖而出，能怎么办？\n第一个办法是加班延长时间，你工作时间长就有可能比你的同事更早提交版本。\n第二个办法是提高效率，你只有把自己的程序高度模块化，才能降低BUG，同时提高速度。\n一个人努力提高了分数，大家努力提高了什么？提高了分数线。\n当所有应用工程师都这么努力的时候，程序模块化程度越来越高，通用性越来越强，自动化测试越来越便捷，原来需要10个人的事情现在只需要1个人。因为十个人为了竞争胜出，都在努力优化改造编程环境，都在努力标准化。\n通过大家的努力，原本不可测的中餐变成了麦当劳，老板需要的人实际上变少了。\n如果行业本身在迅速发展，没关系，可以扩展业务，可以开发更多的需求，覆盖更多的市场。\n一旦遇到大环境压力，比如连大厂都减薪裁员的时候，战线收缩的时候，你会发现可能真的只留下一个人就够了。\n我们反观嵌入式开发。\n嵌入式开发最重要的点也是前面说的那些吗？不是。\n因为生态位不同，所以要求就不同。\n站在一个嵌入式工程师的立场上，他并不是直接面对客户的。他也不可能把应用开发者当作真实的，买单的那个消费者来对待。\n他实际上承担的是三个责任。\n1、要掩盖芯片的BUG。\n芯片的开发周期太长了，动辄几年，改个版本流片回来都要半年，所以有很多问题明知道是硬件的，也得软件去掩盖。\n谁去掩盖？只能是做驱动的人去掩盖。\n2、戴着镣铐支持应用的调用。\n嵌入式软件一方面默默的咽下了芯片的BUG，另一方面要对调用它的应用表现出没有BUG的样子。\n这就使得它的复杂性提高了。\n3、负责定位系统级的问题。\n所谓系统级的问题就是说当应用和芯片没有能力定位的时候，只有居中的嵌入式软件开发者，才能站在全局的视角下，或者找到问题 ，或者掩盖问题。\n这三点才是对嵌入式软件开发者最关键的考核。\n你有没发现，效率并不是第一位的？没有BUG并不是第一位的？理清开发环境并不是第一位的？\n效率为什么不是第一位的？因为没用。\n你再快也没有用，你不是直接面对消费者的。你只要保证自己不会拖应用开发的后腿就足够了。快能怎么样？不创造额外价值呀。\n你没有BUG是不可能的，因为所谓BUG的定义不一样了。作为嵌入式开发者，你保证自己没BUG有啥用？你自己没有BUG，可是你掩盖不了芯片的BUG，东西一样卖不掉，应用一样没法调用。\n至于理清开发环境就更别想了。\n你站在嵌入式软件开发者的视角下想一想，他怎么样才能证明自己是最牛的？\n难道像应用软件工程师一样比速度吗？不，不对。\n**他证明自己的唯一机会在于当别人都搞不定的时候，他能够来救场。\n**\n我在第一家公司的时候，之所以能够从实习生转正，不是因为那些特别勤奋的励志故事，而是我救了一次场。\n">
+<title>并不是所有行业都是卷王胜出的</title>
+
+<link rel='canonical' href='http://localhost:1313/memory-archives/20221214%E5%B9%B6%E4%B8%8D%E6%98%AF%E6%89%80%E6%9C%89%E8%A1%8C%E4%B8%9A%E9%83%BD%E6%98%AF%E5%8D%B7%E7%8E%8B%E8%83%9C%E5%87%BA%E7%9A%84/'>
+
+<link rel="stylesheet" href="/scss/style.min.6a692fd055deae459f2a9767f57f3855ba80cafd5041317f24f7360f6ca47cdf.css"><meta property='og:title' content="并不是所有行业都是卷王胜出的">
+<meta property='og:description' content="\n并不是所有行业都是卷王胜出的 原创 碧树西风 记忆承载 我们聊过一期， 年轻人把成都卷成了另一个后厂村。 有读者问我，是不是只有卷王，才有一线生机，或者说，才是职场里唯一正确的道路？\n有人这么想问题，可能是受到我的影响，我本人是卷王类型的。\n我曾经讲过一段职场案例，在第二家公司的时候，我是负责内核的软件工程师。那么我入职几个月之后就和一位新来的同事合伙，架空了原部门经理，成立了软件架构部，接管了全公司的软件，成了架构师。\n我们这个所谓新的软件架构最重要的工作是什么？就是横插在应用与驱动之间。\n当然，这不是传统意义上的中间件。\n我们深度嵌入驱动当中，也深度嵌入应用当中。我们试图把所有复杂的逻辑调用全部由架构师写好。这样使得写驱动的人，不需要有全局观，他实际上就是配寄存器和调试的。同样使得写应用的人就是负责一些简单的接口调用组合。\n这么做的目的很简单，从上到下整个软件全通，上能对接产品经理，下能对接芯片，只需要几个架构师掌握全局就可以了。\n其余的人，无论是写应用调用的，是白盒测试的，还是配寄存器的，都可以招一些便宜的，经验不丰富的人来，降低成本的同时降低对核心员工的依赖度。\n你看到了，我还是个工程师的时候就表现出非常强的资本家的嘴脸，不过你要注意，当年我参与推动这种技术演变，对我个人来说，所得甚少。并不是说我做了工贼，背叛了自己的阶级，就能得到股票，不可能的。\n我说过很多次，老板不会给你任何奖励，他只会在被迫的情况下给你。所谓你的价值取决于你还能做什么，而不是你做过什么。\n相反，长期来看，我这么干等于自己给自己掘墓，将来如果某一天我被裁，恐怕就是自己埋下的伏笔。\n只不过我不在乎，因为我从来也没有想过要打工一辈子。既然打工只是做实验，那么我当然不在乎自己的长期饭碗了。\n我那么做的核心出发点，出自我的自我定位。每个人的自我定位是不同的，每个人的人生规划也是不同的。\n来问这个问题的读者，他们实际上是站在我就是要一辈子给人打工的前提下，来判断卷是不是能够让自己利益最大化的出路。\n答案显然是否定的。\n卷，到底是不是最优策略，和什么有关？和你身处的这个行业的这个分支领域的生态结构有关。\n我又一次提到了这个词儿，生态结构。 职场是个非常复杂的生态结构，你必须解剖他，否则得出的结论都是似是而非的。\n就比如我曾经做过的这份差事，操作系统开发，驱动开发，这个属于什么大类呢？属于嵌入式开发。\n你把软件开发可以分成两大类，应用开发，嵌入式开发。\n这种分类很粗，我只是为了通过一个案例让读者理解生态位，实际上应用开发本身还可以分，多了去。\n我们今天对比的就是应用开发和嵌入式开发。\n一般来讲，应用开发面对的是什么？是客户。就像你用一个软件，直接接触的都是UI界面，你不可能接触到底层的驱动。\n那么做底层驱动的人，他的客户是什么？是应用开发者，也就是调用他接口的人。\n**客户不同，生态就不同。\n**\n我们想一想，老板对应用开发工程师的要求是什么？\n是做出来的界面好用，开发周期短，BUG少，是这些对吧？\n界面好用意味着客户粘滞度高，会被留下；开发周期短意味着自己的产品先上市，可以与竞争对手打个时间差；BUG少意味着投诉少，新客户转化为老客户的转化率高。\n在这样一个要求下，你想从一众应用软件工程师里面脱颖而出，能怎么办？\n第一个办法是加班延长时间，你工作时间长就有可能比你的同事更早提交版本。\n第二个办法是提高效率，你只有把自己的程序高度模块化，才能降低BUG，同时提高速度。\n一个人努力提高了分数，大家努力提高了什么？提高了分数线。\n当所有应用工程师都这么努力的时候，程序模块化程度越来越高，通用性越来越强，自动化测试越来越便捷，原来需要10个人的事情现在只需要1个人。因为十个人为了竞争胜出，都在努力优化改造编程环境，都在努力标准化。\n通过大家的努力，原本不可测的中餐变成了麦当劳，老板需要的人实际上变少了。\n如果行业本身在迅速发展，没关系，可以扩展业务，可以开发更多的需求，覆盖更多的市场。\n一旦遇到大环境压力，比如连大厂都减薪裁员的时候，战线收缩的时候，你会发现可能真的只留下一个人就够了。\n我们反观嵌入式开发。\n嵌入式开发最重要的点也是前面说的那些吗？不是。\n因为生态位不同，所以要求就不同。\n站在一个嵌入式工程师的立场上，他并不是直接面对客户的。他也不可能把应用开发者当作真实的，买单的那个消费者来对待。\n他实际上承担的是三个责任。\n1、要掩盖芯片的BUG。\n芯片的开发周期太长了，动辄几年，改个版本流片回来都要半年，所以有很多问题明知道是硬件的，也得软件去掩盖。\n谁去掩盖？只能是做驱动的人去掩盖。\n2、戴着镣铐支持应用的调用。\n嵌入式软件一方面默默的咽下了芯片的BUG，另一方面要对调用它的应用表现出没有BUG的样子。\n这就使得它的复杂性提高了。\n3、负责定位系统级的问题。\n所谓系统级的问题就是说当应用和芯片没有能力定位的时候，只有居中的嵌入式软件开发者，才能站在全局的视角下，或者找到问题 ，或者掩盖问题。\n这三点才是对嵌入式软件开发者最关键的考核。\n你有没发现，效率并不是第一位的？没有BUG并不是第一位的？理清开发环境并不是第一位的？\n效率为什么不是第一位的？因为没用。\n你再快也没有用，你不是直接面对消费者的。你只要保证自己不会拖应用开发的后腿就足够了。快能怎么样？不创造额外价值呀。\n你没有BUG是不可能的，因为所谓BUG的定义不一样了。作为嵌入式开发者，你保证自己没BUG有啥用？你自己没有BUG，可是你掩盖不了芯片的BUG，东西一样卖不掉，应用一样没法调用。\n至于理清开发环境就更别想了。\n你站在嵌入式软件开发者的视角下想一想，他怎么样才能证明自己是最牛的？\n难道像应用软件工程师一样比速度吗？不，不对。\n**他证明自己的唯一机会在于当别人都搞不定的时候，他能够来救场。\n**\n我在第一家公司的时候，之所以能够从实习生转正，不是因为那些特别勤奋的励志故事，而是我救了一次场。\n">
+<meta property='og:url' content='http://localhost:1313/memory-archives/20221214%E5%B9%B6%E4%B8%8D%E6%98%AF%E6%89%80%E6%9C%89%E8%A1%8C%E4%B8%9A%E9%83%BD%E6%98%AF%E5%8D%B7%E7%8E%8B%E8%83%9C%E5%87%BA%E7%9A%84/'>
+<meta property='og:site_name' content='芊墨的个人博客'>
+<meta property='og:type' content='article'><meta property='article:section' content='Memory-Archives' /><meta property='article:published_time' content='2022-12-14T12:00:00&#43;08:00'/><meta property='article:modified_time' content='2022-12-14T12:00:00&#43;08:00'/>
+<meta name="twitter:title" content="并不是所有行业都是卷王胜出的">
+<meta name="twitter:description" content="\n并不是所有行业都是卷王胜出的 原创 碧树西风 记忆承载 我们聊过一期， 年轻人把成都卷成了另一个后厂村。 有读者问我，是不是只有卷王，才有一线生机，或者说，才是职场里唯一正确的道路？\n有人这么想问题，可能是受到我的影响，我本人是卷王类型的。\n我曾经讲过一段职场案例，在第二家公司的时候，我是负责内核的软件工程师。那么我入职几个月之后就和一位新来的同事合伙，架空了原部门经理，成立了软件架构部，接管了全公司的软件，成了架构师。\n我们这个所谓新的软件架构最重要的工作是什么？就是横插在应用与驱动之间。\n当然，这不是传统意义上的中间件。\n我们深度嵌入驱动当中，也深度嵌入应用当中。我们试图把所有复杂的逻辑调用全部由架构师写好。这样使得写驱动的人，不需要有全局观，他实际上就是配寄存器和调试的。同样使得写应用的人就是负责一些简单的接口调用组合。\n这么做的目的很简单，从上到下整个软件全通，上能对接产品经理，下能对接芯片，只需要几个架构师掌握全局就可以了。\n其余的人，无论是写应用调用的，是白盒测试的，还是配寄存器的，都可以招一些便宜的，经验不丰富的人来，降低成本的同时降低对核心员工的依赖度。\n你看到了，我还是个工程师的时候就表现出非常强的资本家的嘴脸，不过你要注意，当年我参与推动这种技术演变，对我个人来说，所得甚少。并不是说我做了工贼，背叛了自己的阶级，就能得到股票，不可能的。\n我说过很多次，老板不会给你任何奖励，他只会在被迫的情况下给你。所谓你的价值取决于你还能做什么，而不是你做过什么。\n相反，长期来看，我这么干等于自己给自己掘墓，将来如果某一天我被裁，恐怕就是自己埋下的伏笔。\n只不过我不在乎，因为我从来也没有想过要打工一辈子。既然打工只是做实验，那么我当然不在乎自己的长期饭碗了。\n我那么做的核心出发点，出自我的自我定位。每个人的自我定位是不同的，每个人的人生规划也是不同的。\n来问这个问题的读者，他们实际上是站在我就是要一辈子给人打工的前提下，来判断卷是不是能够让自己利益最大化的出路。\n答案显然是否定的。\n卷，到底是不是最优策略，和什么有关？和你身处的这个行业的这个分支领域的生态结构有关。\n我又一次提到了这个词儿，生态结构。 职场是个非常复杂的生态结构，你必须解剖他，否则得出的结论都是似是而非的。\n就比如我曾经做过的这份差事，操作系统开发，驱动开发，这个属于什么大类呢？属于嵌入式开发。\n你把软件开发可以分成两大类，应用开发，嵌入式开发。\n这种分类很粗，我只是为了通过一个案例让读者理解生态位，实际上应用开发本身还可以分，多了去。\n我们今天对比的就是应用开发和嵌入式开发。\n一般来讲，应用开发面对的是什么？是客户。就像你用一个软件，直接接触的都是UI界面，你不可能接触到底层的驱动。\n那么做底层驱动的人，他的客户是什么？是应用开发者，也就是调用他接口的人。\n**客户不同，生态就不同。\n**\n我们想一想，老板对应用开发工程师的要求是什么？\n是做出来的界面好用，开发周期短，BUG少，是这些对吧？\n界面好用意味着客户粘滞度高，会被留下；开发周期短意味着自己的产品先上市，可以与竞争对手打个时间差；BUG少意味着投诉少，新客户转化为老客户的转化率高。\n在这样一个要求下，你想从一众应用软件工程师里面脱颖而出，能怎么办？\n第一个办法是加班延长时间，你工作时间长就有可能比你的同事更早提交版本。\n第二个办法是提高效率，你只有把自己的程序高度模块化，才能降低BUG，同时提高速度。\n一个人努力提高了分数，大家努力提高了什么？提高了分数线。\n当所有应用工程师都这么努力的时候，程序模块化程度越来越高，通用性越来越强，自动化测试越来越便捷，原来需要10个人的事情现在只需要1个人。因为十个人为了竞争胜出，都在努力优化改造编程环境，都在努力标准化。\n通过大家的努力，原本不可测的中餐变成了麦当劳，老板需要的人实际上变少了。\n如果行业本身在迅速发展，没关系，可以扩展业务，可以开发更多的需求，覆盖更多的市场。\n一旦遇到大环境压力，比如连大厂都减薪裁员的时候，战线收缩的时候，你会发现可能真的只留下一个人就够了。\n我们反观嵌入式开发。\n嵌入式开发最重要的点也是前面说的那些吗？不是。\n因为生态位不同，所以要求就不同。\n站在一个嵌入式工程师的立场上，他并不是直接面对客户的。他也不可能把应用开发者当作真实的，买单的那个消费者来对待。\n他实际上承担的是三个责任。\n1、要掩盖芯片的BUG。\n芯片的开发周期太长了，动辄几年，改个版本流片回来都要半年，所以有很多问题明知道是硬件的，也得软件去掩盖。\n谁去掩盖？只能是做驱动的人去掩盖。\n2、戴着镣铐支持应用的调用。\n嵌入式软件一方面默默的咽下了芯片的BUG，另一方面要对调用它的应用表现出没有BUG的样子。\n这就使得它的复杂性提高了。\n3、负责定位系统级的问题。\n所谓系统级的问题就是说当应用和芯片没有能力定位的时候，只有居中的嵌入式软件开发者，才能站在全局的视角下，或者找到问题 ，或者掩盖问题。\n这三点才是对嵌入式软件开发者最关键的考核。\n你有没发现，效率并不是第一位的？没有BUG并不是第一位的？理清开发环境并不是第一位的？\n效率为什么不是第一位的？因为没用。\n你再快也没有用，你不是直接面对消费者的。你只要保证自己不会拖应用开发的后腿就足够了。快能怎么样？不创造额外价值呀。\n你没有BUG是不可能的，因为所谓BUG的定义不一样了。作为嵌入式开发者，你保证自己没BUG有啥用？你自己没有BUG，可是你掩盖不了芯片的BUG，东西一样卖不掉，应用一样没法调用。\n至于理清开发环境就更别想了。\n你站在嵌入式软件开发者的视角下想一想，他怎么样才能证明自己是最牛的？\n难道像应用软件工程师一样比速度吗？不，不对。\n**他证明自己的唯一机会在于当别人都搞不定的时候，他能够来救场。\n**\n我在第一家公司的时候，之所以能够从实习生转正，不是因为那些特别勤奋的励志故事，而是我救了一次场。\n">
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column compact"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="Toggle Menu">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+            
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">芊墨的个人博客</a></h1>
+            <h2 class="site-description">记忆承载</h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>首页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/memory-archives/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>记忆承载</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/%E8%AF%B7%E8%BE%A9/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
+  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
+</svg>
+
+
+
+                
+                <span>请辩</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/archives/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>归档</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/search/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>搜索</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span>Dark Mode</span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            <a href="/categories/%E8%AE%B0%E5%BF%86%E6%89%BF%E8%BD%BD/" >
+                记忆承载
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/memory-archives/20221214%E5%B9%B6%E4%B8%8D%E6%98%AF%E6%89%80%E6%9C%89%E8%A1%8C%E4%B8%9A%E9%83%BD%E6%98%AF%E5%8D%B7%E7%8E%8B%E8%83%9C%E5%87%BA%E7%9A%84/">并不是所有行业都是卷王胜出的</a>
+        </h2>
+    
+        
+    </div>
+
+    
+    
+    
+    
+    <footer class="article-time">
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                <time class="article-time--published">Dec 14, 2022</time>
+            </div>
+        
+
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                <time class="article-time--reading">
+                    1 minute read
+                </time>
+            </div>
+        
+    </footer>
+    
+
+    
+</div>
+
+</header>
+
+    <section class="article-content">
+    
+    
+    <p><img src="https://mmbiz.qpic.cn/mmbiz_jpg/VToK8ByghCiaic4GBLT48Z2x6nDicW06ZN5MUcES2m3XKMRuBYJAgIlx0yJcZn32jhECjYNvarNupV5O4ldicnowHw/0?wx_fmt=jpeg"
+	
+	
+	
+	loading="lazy"
+	
+		alt="cover_image"
+	
+	
+></p>
+<h1 id="并不是所有行业都是卷王胜出的">并不是所有行业都是卷王胜出的
+</h1><p>原创  碧树西风  <a class="link" href="javascript:void%5c%280%5c%29;" > 记忆承载 </a></p>
+<hr>
+<p>我们聊过一期， <a class="link" href="http://mp.weixin.qq.com/s?__biz=MzU3NDc5Nzc0NQ==&amp;mid=2247521253&amp;idx=2&amp;sn=d0c3ceeb4e274dc3ef8582f0856f013b&amp;chksm=fd2e313bca59b82d5438a353f005f541ab889a6e4e80bfa6af394fbda22d6ecebc7273376ac1&amp;scene=21#wechat_redirect"  target="_blank" rel="noopener"
+    > 年轻人把成都卷成了另一个后厂村。
+</a></p>
+<p>有读者问我，是不是只有卷王，才有一线生机，或者说，才是职场里唯一正确的道路？</p>
+<p>有人这么想问题，可能是受到我的影响，我本人是卷王类型的。</p>
+<p>我曾经讲过一段职场案例，在第二家公司的时候，我是负责内核的软件工程师。那么我入职几个月之后就和一位新来的同事合伙，架空了原部门经理，成立了软件架构部，接管了全公司的软件，成了架构师。</p>
+<p>我们这个所谓新的软件架构最重要的工作是什么？就是横插在应用与驱动之间。</p>
+<p>当然，这不是传统意义上的中间件。</p>
+<p>我们深度嵌入驱动当中，也深度嵌入应用当中。我们试图把所有复杂的逻辑调用全部由架构师写好。这样使得写驱动的人，不需要有全局观，他实际上就是配寄存器和调试的。同样使得写应用的人就是负责一些简单的接口调用组合。</p>
+<p>这么做的目的很简单，从上到下整个软件全通，上能对接产品经理，下能对接芯片，只需要几个架构师掌握全局就可以了。</p>
+<p>其余的人，无论是写应用调用的，是白盒测试的，还是配寄存器的，都可以招一些便宜的，经验不丰富的人来，降低成本的同时降低对核心员工的依赖度。</p>
+<p>你看到了，我还是个工程师的时候就表现出非常强的资本家的嘴脸，不过你要注意，当年我参与推动这种技术演变，对我个人来说，所得甚少。并不是说我做了工贼，背叛了自己的阶级，就能得到股票，不可能的。</p>
+<p>我说过很多次，老板不会给你任何奖励，他只会在被迫的情况下给你。所谓你的价值取决于你还能做什么，而不是你做过什么。</p>
+<p>相反，长期来看，我这么干等于自己给自己掘墓，将来如果某一天我被裁，恐怕就是自己埋下的伏笔。</p>
+<p>只不过我不在乎，因为我从来也没有想过要打工一辈子。既然打工只是做实验，那么我当然不在乎自己的长期饭碗了。</p>
+<p>我那么做的核心出发点，出自我的自我定位。每个人的自我定位是不同的，每个人的人生规划也是不同的。</p>
+<p>来问这个问题的读者，他们实际上是站在我就是要一辈子给人打工的前提下，来判断卷是不是能够让自己利益最大化的出路。</p>
+<p>答案显然是否定的。</p>
+<p>卷，到底是不是最优策略，和什么有关？和你身处的这个行业的这个分支领域的生态结构有关。</p>
+<p><a class="link" href="http://mp.weixin.qq.com/s?__biz=MzU3NDc5Nzc0NQ==&amp;mid=2247520992&amp;idx=1&amp;sn=6d988ad45c1d9139c87dee37b764fade&amp;chksm=fd2e303eca59b92871f624bf9a21b208d726d029e63ae6fed25859947fcab139e8d6c50d415c&amp;scene=21#wechat_redirect"  target="_blank" rel="noopener"
+    > 我又一次提到了这个词儿，生态结构。
+</a></p>
+<p>职场是个非常复杂的生态结构，你必须解剖他，否则得出的结论都是似是而非的。</p>
+<p>就比如我曾经做过的这份差事，操作系统开发，驱动开发，这个属于什么大类呢？属于嵌入式开发。</p>
+<p>你把软件开发可以分成两大类，应用开发，嵌入式开发。</p>
+<p>这种分类很粗，我只是为了通过一个案例让读者理解生态位，实际上应用开发本身还可以分，多了去。</p>
+<p>我们今天对比的就是应用开发和嵌入式开发。</p>
+<p>一般来讲，应用开发面对的是什么？是客户。就像你用一个软件，直接接触的都是UI界面，你不可能接触到底层的驱动。</p>
+<p>那么做底层驱动的人，他的客户是什么？是应用开发者，也就是调用他接口的人。</p>
+<p>**客户不同，生态就不同。<br>
+**</p>
+<p>我们想一想，老板对应用开发工程师的要求是什么？</p>
+<p>是做出来的界面好用，开发周期短，BUG少，是这些对吧？</p>
+<p>界面好用意味着客户粘滞度高，会被留下；开发周期短意味着自己的产品先上市，可以与竞争对手打个时间差；BUG少意味着投诉少，新客户转化为老客户的转化率高。</p>
+<p>在这样一个要求下，你想从一众应用软件工程师里面脱颖而出，能怎么办？</p>
+<p>第一个办法是加班延长时间，你工作时间长就有可能比你的同事更早提交版本。</p>
+<p>第二个办法是提高效率，你只有把自己的程序高度模块化，才能降低BUG，同时提高速度。</p>
+<p>一个人努力提高了分数，大家努力提高了什么？提高了分数线。</p>
+<p>当所有应用工程师都这么努力的时候，程序模块化程度越来越高，通用性越来越强，自动化测试越来越便捷，原来需要10个人的事情现在只需要1个人。因为十个人为了竞争胜出，都在努力优化改造编程环境，都在努力标准化。</p>
+<p>通过大家的努力，原本不可测的中餐变成了麦当劳，老板需要的人实际上变少了。</p>
+<p>如果行业本身在迅速发展，没关系，可以扩展业务，可以开发更多的需求，覆盖更多的市场。</p>
+<p>一旦遇到大环境压力，比如连大厂都减薪裁员的时候，战线收缩的时候，你会发现可能真的只留下一个人就够了。</p>
+<p>我们反观嵌入式开发。</p>
+<p>嵌入式开发最重要的点也是前面说的那些吗？不是。</p>
+<p>因为生态位不同，所以要求就不同。</p>
+<p>站在一个嵌入式工程师的立场上，他并不是直接面对客户的。他也不可能把应用开发者当作真实的，买单的那个消费者来对待。</p>
+<p>他实际上承担的是三个责任。</p>
+<p>1、要掩盖芯片的BUG。</p>
+<p>芯片的开发周期太长了，动辄几年，改个版本流片回来都要半年，所以有很多问题明知道是硬件的，也得软件去掩盖。</p>
+<p>谁去掩盖？只能是做驱动的人去掩盖。</p>
+<p>2、戴着镣铐支持应用的调用。</p>
+<p>嵌入式软件一方面默默的咽下了芯片的BUG，另一方面要对调用它的应用表现出没有BUG的样子。</p>
+<p>这就使得它的复杂性提高了。</p>
+<p>3、负责定位系统级的问题。</p>
+<p>所谓系统级的问题就是说当应用和芯片没有能力定位的时候，只有居中的嵌入式软件开发者，才能站在全局的视角下，或者找到问题 ，或者掩盖问题。</p>
+<p>这三点才是对嵌入式软件开发者最关键的考核。</p>
+<p>你有没发现，效率并不是第一位的？没有BUG并不是第一位的？理清开发环境并不是第一位的？</p>
+<p>效率为什么不是第一位的？因为没用。</p>
+<p>你再快也没有用，你不是直接面对消费者的。你只要保证自己不会拖应用开发的后腿就足够了。快能怎么样？不创造额外价值呀。</p>
+<p>你没有BUG是不可能的，因为所谓BUG的定义不一样了。作为嵌入式开发者，你保证自己没BUG有啥用？你自己没有BUG，可是你掩盖不了芯片的BUG，东西一样卖不掉，应用一样没法调用。</p>
+<p>至于理清开发环境就更别想了。</p>
+<p>你站在嵌入式软件开发者的视角下想一想，他怎么样才能证明自己是最牛的？</p>
+<p>难道像应用软件工程师一样比速度吗？不，不对。</p>
+<p>**他证明自己的唯一机会在于当别人都搞不定的时候，他能够来救场。<br>
+**</p>
+<p>我在第一家公司的时候，之所以能够从实习生转正，不是因为那些特别勤奋的励志故事，而是我救了一次场。</p>
+<p>我们老板带着全公司除了我师父之外的剩下的所有技术大咖在美国做演示，在争取第二轮融资。</p>
+<p>现场发现张三拿起电话打给李四，李四能听到张三的声音，张三就是听不到李四的声音。</p>
+<p>大家不计时差的配合，不睡眠连续调试了好几十个小时，眼见资方要到了，问题解决不了。两边都急疯了。</p>
+<p>后来是我定位出BUG，并想出办法掩盖，让演示能够顺利进行。因此功，得以毕业后留用。</p>
+<p>这个问题的根源，是应用部门的经理导致的，她一个博士，一个在贝尔实验室工作多年的高工，楞是把IMS体系都给搞错了。</p>
+<p>我难道能查出她的BUG吗？不能。我没有研究过IMS体系，怎么可能看懂她的代码。</p>
+<p>我也不可能去调试，操作系统是很庞大的，你一行行调试那要多少年。</p>
+<p>我师父当年喜欢我，虽然我基础很差他都很喜欢我，愿意手把手教我，是因为我的直觉很强。</p>
+<p>用他开玩笑的话说，我有一种能够在公共厕所里一瞬间就找到唯一的那枚未消化的稻谷的能力。</p>
+<p>换别人上，可能要把整个厕所翻遍，用无数的水去冲洗，我好像天生就知道。</p>
+<p>嵌入式工程师想要混得好，千万不要把房间整理干净。房间越干净，你就越没有价值。</p>
+<p>越混乱，越离不开你。</p>
+<p>就像我提过的那个昔日甲方里管机房的哥们，他即便不利用工作之便借大网的力量去挖矿，即便没有遇到行情。他那种专门喜欢把机房搞得一团糟，只有他才能救场的职场生存模式，也足以让他吃这碗饭吃到老。</p>
+<p>正因为考核标准和应用软件工程师不一样，所以嵌入式工程师们集体更加倾向于摆烂，或者说，喜欢把开发环境弄得乱糟糟，给定位问题添加难度。</p>
+<p>有时候说穿了，为什么他能从厕所里找到唯一的稻壳？也许就是他藏的呀。或者他闲的没事干，当初就偷偷观察每一个上厕所的人，人家的BUG他看在眼里记在心里，平日里不说，关键时刻他冲上去就翻出来，显得自己不可或缺。</p>
+<p>这种集体摆烂，使得嵌入式软件的开发环境的进展，远不如应用程序那样一日千里。</p>
+<p>那么遇到市场危机的时候，他们反而不容易被干掉。</p>
+<p>很有意思对吧？有的人卷着卷着，把自己的岗位卷没了。有的人尽干那种没名堂的事情，反而保住了自己的位置。</p>
+<p>我只是随便举个例子，请勿对号入座。</p>
+<p>这种因为生态结构导致的集体性的选择差异反过来影响了生态位的现象，其实在各行各业，各个分支领域里都比比皆是。</p>
+<p>所以你到底要不要卷，和你所处的位置有关。说到底，蜜蜂那么勤奋是为了活着，树懒那么懒，也是为了活着。</p>
+<p>预览时标签不可点</p>
+<p>修改于</p>
+<p>微信扫一扫<br>
+关注该公众号</p>
+<p>微信扫一扫<br>
+使用小程序</p>
+<hr>
+<hr>
+<hr>
+<p>×  分析</p>
+<p>__</p>
+<p><img src="http://mmbiz.qpic.cn/mmbiz_png/VToK8ByghCjMMpooWiaxXMicwibNYdHRtPcCh8RLMCbPsawGa3Iky2ic4LzmG1Zb45ia1PLCUNzFvib9Tfpa9v2VkMgg/0?wx_fmt=png"
+	
+	
+	
+	loading="lazy"
+	
+		alt="作者头像"
+	
+	
+></p>
+<p>微信扫一扫可打开此内容，<br>
+使用完整服务</p>
+<p>：  ，  ，  ，  ，  ，  ，  ，  ，  ，  ，  ，  ，  。  视频  小程序  赞  ，轻点两下取消赞  在看  ，轻点两下取消在看
+分享  留言  收藏  听过</p>
+
+</section>
+
+
+    <footer class="article-footer">
+    
+
+    
+    <section class="article-copyright">
+        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <path d="M14.5 9a3.5 4 0 1 0 0 6" />
+</svg>
+
+
+
+        <span>Licensed under CC BY-NC-SA 4.0</span>
+    </section>
+    </footer>
+
+
+    
+        <link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI&#43;WdtXRGWt2kTvGFasHpSy3SV"crossorigin="anonymous"
+            ><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG&#43;vnGctmUb0ZY0l8"crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"integrity="sha384-&#43;VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4&#43;/RRE05"crossorigin="anonymous"
+                defer
+                >
+            </script><script>
+    window.addEventListener("DOMContentLoaded", () => {
+	const mainArticleElement = document.querySelector(".main-article");
+        renderMathInElement(mainArticleElement, {
+            delimiters: [
+                { left: "$$", right: "$$", display: true },
+                { left: "$", right: "$", display: false },
+                { left: "\\(", right: "\\)", display: false },
+                { left: "\\[", right: "\\]", display: true }
+            ],
+            ignoredClasses: ["gist"]
+        });})
+</script>
+
+    
+</article>
+
+    
+
+    
+
+     
+    
+        
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+        2025 芊墨的个人博客
+    </section>
+    
+    <section class="powerby">
+        
+            © 2025 李芊墨 <br/>
+        Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.31.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+    </section>
+</footer>
+
+
+    
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+    
+    <div class="pswp__bg"></div>
+
+    
+    <div class="pswp__scroll-wrap">
+
+        
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        
+        <div class="pswp__ui pswp__ui--hidden">
+
+            <div class="pswp__top-bar">
+
+                
+
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                
+                
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
+                defer
+                >
+            </script><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
+            ><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
+            >
+
+            </main>
+        </div>
+        <script 
+                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
+                
+                >
+            </script><script type="text/javascript" src="/ts/main.b5f500271a2278a799c8f8ff0a0ef390c6e88f2033d6f6565967fea97832a96e.js" defer></script>
+<script>
+    (function () {
+        const customFont = document.createElement('link');
+        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+
+        customFont.type = "text/css";
+        customFont.rel = "stylesheet";
+
+        document.head.appendChild(customFont);
+    }());
+</script>
+
+    </body>
+</html>

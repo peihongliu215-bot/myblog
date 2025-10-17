@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr">
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="微信改版，我想测试一下 原创 蔡垒磊 请辩 文 | 蔡垒磊\n首先容我表示对“腾讯”这家公司的敬意，它总是能踩对点，无论你说它有多么爱抄袭，它也总是能够抄到正确的点上。\n再容我表示对这家公司的小小鄙视，它真的就只是抄袭，如果不是第一次因为运气而抄在了点子上（第一次是纯的运气），后面的这些它都抄不赢——尤其是最近的几次更新，洗稿的审稿委员会和这个推荐机制，我严重怀疑它内部的某些员工认真地把我在公开场合发表的某产品白皮书拷贝了N份贴在了全公司的墙上——所幸白皮书里只包含了小部分的构思。\n进入正题，今天看到微信发布了新版本，改动是这样的：\n我把几个改动拿来说一说：\n1.界面的图我就不截了，大家可以自行下载来看，我的主观偏好认为的确比之前的好看了，之前的微信总让我有一种“它的成功靠的不是产品”的感觉，尤其是在我自己做了类似的产品之后，觉得它应该改进的地方越来越多，这版好多了。\n2.把短视频的入口拎了出来，放在了“我的”的右上角以及下拉的位置。\n考虑到不久前强推了“微视”，可以视作是微信对短视频风口的重视，但同时这也是我开头说的鄙视——几乎每次都是人家先做了开荒牛，发现了一座金矿，就马上过来抢，大矿要，小矿也不放过——虽然作为领头羊，的确可以使用“跟随策略”，但把这个策略用成这个样子还是让人不齿，就像哈登的后撤步造犯规，真的可以用，但每次都这样涨分，就有种说不出的感觉，大概是“你没错，但我就是不喜欢你”的感觉。\n3.公众号右下角的“赞”改成了“好看”，同时将推荐至“看一看”的“好看”区域。\n我想重点说一下这个改动。\n微信的“看一看”在我看来一直是一个鸡肋的区域，做了一个类似“低配版今日头条”一样的东西，入口又藏得极深，根本毫无用处。\n但现在不是了。\n由于被朋友点击了“好看”的文章能直接进入这个区域，且下面可以直接跟微信好友进行互动，这就等于把朋友圈的一部分“推荐文章”的功能移植了过去。\n以往请辩的读者让我最揪心的一句话就是：蔡叔，这篇文章真的很好，但原谅我只会默默点个赞而不会分享到朋友圈，因为我怕被喷。\n如今，只要在右下角点击一下“好看”就等于完成了分享，你不需要打赏我，也不需要对“没有进行任何分享”而感到欠了我。你觉得好看就点一下，帮助进行了传播又不对你的朋友造成打扰，还容易找到同频的人。\n每个人都可以、也应该单纯而自由地表达自己的态度 ——微信又做了对的事。\n今天的测试内容是： 有多少比例的用户会在右下角点击“好看”。\n我跟公司同事打了个赌，我说会超过5%，他们说肯定不会到，赌资是一顿下午茶。我很久没喝下午茶了，让我赢一下？感谢各位。\n为防错过更新，请将请辩设为“星标”\n**\n**\n感谢~\n预览时标签不可点\n微信扫一扫\n关注该公众号\n微信扫一扫\n使用小程序\n× 分析\n__\n微信扫一扫可打开此内容，\n使用完整服务\n： ， ， ， ， ， ， ， ， ， ， ， ， 。 视频 小程序 赞 ，轻点两下取消赞 在看 ，轻点两下取消在看 分享 留言 收藏 听过\n">
+<title>微信改版我想测试一下</title>
+
+<link rel='canonical' href='http://localhost:1313/%E8%AF%B7%E8%BE%A9/20181221%E5%BE%AE%E4%BF%A1%E6%94%B9%E7%89%88%E6%88%91%E6%83%B3%E6%B5%8B%E8%AF%95%E4%B8%80%E4%B8%8B/'>
+
+<link rel="stylesheet" href="/scss/style.min.6a692fd055deae459f2a9767f57f3855ba80cafd5041317f24f7360f6ca47cdf.css"><meta property='og:title' content="微信改版我想测试一下">
+<meta property='og:description' content="微信改版，我想测试一下 原创 蔡垒磊 请辩 文 | 蔡垒磊\n首先容我表示对“腾讯”这家公司的敬意，它总是能踩对点，无论你说它有多么爱抄袭，它也总是能够抄到正确的点上。\n再容我表示对这家公司的小小鄙视，它真的就只是抄袭，如果不是第一次因为运气而抄在了点子上（第一次是纯的运气），后面的这些它都抄不赢——尤其是最近的几次更新，洗稿的审稿委员会和这个推荐机制，我严重怀疑它内部的某些员工认真地把我在公开场合发表的某产品白皮书拷贝了N份贴在了全公司的墙上——所幸白皮书里只包含了小部分的构思。\n进入正题，今天看到微信发布了新版本，改动是这样的：\n我把几个改动拿来说一说：\n1.界面的图我就不截了，大家可以自行下载来看，我的主观偏好认为的确比之前的好看了，之前的微信总让我有一种“它的成功靠的不是产品”的感觉，尤其是在我自己做了类似的产品之后，觉得它应该改进的地方越来越多，这版好多了。\n2.把短视频的入口拎了出来，放在了“我的”的右上角以及下拉的位置。\n考虑到不久前强推了“微视”，可以视作是微信对短视频风口的重视，但同时这也是我开头说的鄙视——几乎每次都是人家先做了开荒牛，发现了一座金矿，就马上过来抢，大矿要，小矿也不放过——虽然作为领头羊，的确可以使用“跟随策略”，但把这个策略用成这个样子还是让人不齿，就像哈登的后撤步造犯规，真的可以用，但每次都这样涨分，就有种说不出的感觉，大概是“你没错，但我就是不喜欢你”的感觉。\n3.公众号右下角的“赞”改成了“好看”，同时将推荐至“看一看”的“好看”区域。\n我想重点说一下这个改动。\n微信的“看一看”在我看来一直是一个鸡肋的区域，做了一个类似“低配版今日头条”一样的东西，入口又藏得极深，根本毫无用处。\n但现在不是了。\n由于被朋友点击了“好看”的文章能直接进入这个区域，且下面可以直接跟微信好友进行互动，这就等于把朋友圈的一部分“推荐文章”的功能移植了过去。\n以往请辩的读者让我最揪心的一句话就是：蔡叔，这篇文章真的很好，但原谅我只会默默点个赞而不会分享到朋友圈，因为我怕被喷。\n如今，只要在右下角点击一下“好看”就等于完成了分享，你不需要打赏我，也不需要对“没有进行任何分享”而感到欠了我。你觉得好看就点一下，帮助进行了传播又不对你的朋友造成打扰，还容易找到同频的人。\n每个人都可以、也应该单纯而自由地表达自己的态度 ——微信又做了对的事。\n今天的测试内容是： 有多少比例的用户会在右下角点击“好看”。\n我跟公司同事打了个赌，我说会超过5%，他们说肯定不会到，赌资是一顿下午茶。我很久没喝下午茶了，让我赢一下？感谢各位。\n为防错过更新，请将请辩设为“星标”\n**\n**\n感谢~\n预览时标签不可点\n微信扫一扫\n关注该公众号\n微信扫一扫\n使用小程序\n× 分析\n__\n微信扫一扫可打开此内容，\n使用完整服务\n： ， ， ， ， ， ， ， ， ， ， ， ， 。 视频 小程序 赞 ，轻点两下取消赞 在看 ，轻点两下取消在看 分享 留言 收藏 听过\n">
+<meta property='og:url' content='http://localhost:1313/%E8%AF%B7%E8%BE%A9/20181221%E5%BE%AE%E4%BF%A1%E6%94%B9%E7%89%88%E6%88%91%E6%83%B3%E6%B5%8B%E8%AF%95%E4%B8%80%E4%B8%8B/'>
+<meta property='og:site_name' content='芊墨的个人博客'>
+<meta property='og:type' content='article'><meta property='article:section' content='请辩' /><meta property='article:tag' content='辩论' /><meta property='article:published_time' content='2018-12-21T12:00:00&#43;08:00'/><meta property='article:modified_time' content='2018-12-21T12:00:00&#43;08:00'/>
+<meta name="twitter:title" content="微信改版我想测试一下">
+<meta name="twitter:description" content="微信改版，我想测试一下 原创 蔡垒磊 请辩 文 | 蔡垒磊\n首先容我表示对“腾讯”这家公司的敬意，它总是能踩对点，无论你说它有多么爱抄袭，它也总是能够抄到正确的点上。\n再容我表示对这家公司的小小鄙视，它真的就只是抄袭，如果不是第一次因为运气而抄在了点子上（第一次是纯的运气），后面的这些它都抄不赢——尤其是最近的几次更新，洗稿的审稿委员会和这个推荐机制，我严重怀疑它内部的某些员工认真地把我在公开场合发表的某产品白皮书拷贝了N份贴在了全公司的墙上——所幸白皮书里只包含了小部分的构思。\n进入正题，今天看到微信发布了新版本，改动是这样的：\n我把几个改动拿来说一说：\n1.界面的图我就不截了，大家可以自行下载来看，我的主观偏好认为的确比之前的好看了，之前的微信总让我有一种“它的成功靠的不是产品”的感觉，尤其是在我自己做了类似的产品之后，觉得它应该改进的地方越来越多，这版好多了。\n2.把短视频的入口拎了出来，放在了“我的”的右上角以及下拉的位置。\n考虑到不久前强推了“微视”，可以视作是微信对短视频风口的重视，但同时这也是我开头说的鄙视——几乎每次都是人家先做了开荒牛，发现了一座金矿，就马上过来抢，大矿要，小矿也不放过——虽然作为领头羊，的确可以使用“跟随策略”，但把这个策略用成这个样子还是让人不齿，就像哈登的后撤步造犯规，真的可以用，但每次都这样涨分，就有种说不出的感觉，大概是“你没错，但我就是不喜欢你”的感觉。\n3.公众号右下角的“赞”改成了“好看”，同时将推荐至“看一看”的“好看”区域。\n我想重点说一下这个改动。\n微信的“看一看”在我看来一直是一个鸡肋的区域，做了一个类似“低配版今日头条”一样的东西，入口又藏得极深，根本毫无用处。\n但现在不是了。\n由于被朋友点击了“好看”的文章能直接进入这个区域，且下面可以直接跟微信好友进行互动，这就等于把朋友圈的一部分“推荐文章”的功能移植了过去。\n以往请辩的读者让我最揪心的一句话就是：蔡叔，这篇文章真的很好，但原谅我只会默默点个赞而不会分享到朋友圈，因为我怕被喷。\n如今，只要在右下角点击一下“好看”就等于完成了分享，你不需要打赏我，也不需要对“没有进行任何分享”而感到欠了我。你觉得好看就点一下，帮助进行了传播又不对你的朋友造成打扰，还容易找到同频的人。\n每个人都可以、也应该单纯而自由地表达自己的态度 ——微信又做了对的事。\n今天的测试内容是： 有多少比例的用户会在右下角点击“好看”。\n我跟公司同事打了个赌，我说会超过5%，他们说肯定不会到，赌资是一顿下午茶。我很久没喝下午茶了，让我赢一下？感谢各位。\n为防错过更新，请将请辩设为“星标”\n**\n**\n感谢~\n预览时标签不可点\n微信扫一扫\n关注该公众号\n微信扫一扫\n使用小程序\n× 分析\n__\n微信扫一扫可打开此内容，\n使用完整服务\n： ， ， ， ， ， ， ， ， ， ， ， ， 。 视频 小程序 赞 ，轻点两下取消赞 在看 ，轻点两下取消在看 分享 留言 收藏 听过\n">
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column compact"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="Toggle Menu">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+            
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">芊墨的个人博客</a></h1>
+            <h2 class="site-description">记忆承载</h2>
+        </div>
+    </header><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>首页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/memory-archives/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>记忆承载</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/%E8%AF%B7%E8%BE%A9/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
+  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
+</svg>
+
+
+
+                
+                <span>请辩</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/archives/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>归档</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/search/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>搜索</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span>Dark Mode</span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+    <header class="article-category">
+        
+            <a href="/categories/%E8%AF%B7%E8%BE%A9/" >
+                请辩
+            </a>
+        
+    </header>
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/%E8%AF%B7%E8%BE%A9/20181221%E5%BE%AE%E4%BF%A1%E6%94%B9%E7%89%88%E6%88%91%E6%83%B3%E6%B5%8B%E8%AF%95%E4%B8%80%E4%B8%8B/">微信改版我想测试一下</a>
+        </h2>
+    
+        
+    </div>
+
+    
+    
+    
+    
+    <footer class="article-time">
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                <time class="article-time--published">Dec 21, 2018</time>
+            </div>
+        
+
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <polyline points="12 7 12 12 15 15" />
+</svg>
+
+
+
+                <time class="article-time--reading">
+                    1 minute read
+                </time>
+            </div>
+        
+    </footer>
+    
+
+    
+</div>
+
+</header>
+
+    <section class="article-content">
+    
+    
+    <h1 id="微信改版我想测试一下">微信改版，我想测试一下
+</h1><p>原创  蔡垒磊  <a class="link" href="javascript:void%5c%280%5c%29;" > 请辩 </a></p>
+<hr>
+<p>文 | 蔡垒磊</p>
+<p>首先容我表示对“腾讯”这家公司的敬意，它总是能踩对点，无论你说它有多么爱抄袭，它也总是能够抄到正确的点上。</p>
+<p>再容我表示对这家公司的小小鄙视，它真的就只是抄袭，如果不是第一次因为运气而抄在了点子上（第一次是纯的运气），后面的这些它都抄不赢——尤其是最近的几次更新，洗稿的审稿委员会和这个推荐机制，我严重怀疑它内部的某些员工认真地把我在公开场合发表的某产品白皮书拷贝了N份贴在了全公司的墙上——所幸白皮书里只包含了小部分的构思。</p>
+<p>进入正题，今天看到微信发布了新版本，改动是这样的：</p>
+<p><img src="https://mmbiz.qpic.cn/mmbiz_png/CqVtn2pH8E7GHzdKnRfBbCl34iciakkIdLelo2us1V0BlTdLn6Lu2n2fvc3KgHliaW6ALqXs2DAuHLaEoMzOScUNA/640?wx_fmt=png"
+	
+	
+	
+	loading="lazy"
+	
+	
+></p>
+<p>我把几个改动拿来说一说：</p>
+<p>1.界面的图我就不截了，大家可以自行下载来看，我的主观偏好认为的确比之前的好看了，之前的微信总让我有一种“它的成功靠的不是产品”的感觉，尤其是在我自己做了类似的产品之后，觉得它应该改进的地方越来越多，这版好多了。</p>
+<p>2.把短视频的入口拎了出来，放在了“我的”的右上角以及下拉的位置。</p>
+<p>考虑到不久前强推了“微视”，可以视作是微信对短视频风口的重视，但同时这也是我开头说的鄙视——几乎每次都是人家先做了开荒牛，发现了一座金矿，就马上过来抢，大矿要，小矿也不放过——虽然作为领头羊，的确可以使用“跟随策略”，但把这个策略用成这个样子还是让人不齿，就像哈登的后撤步造犯规，真的可以用，但每次都这样涨分，就有种说不出的感觉，大概是“你没错，但我就是不喜欢你”的感觉。</p>
+<p>3.公众号右下角的“赞”改成了“好看”，同时将推荐至“看一看”的“好看”区域。</p>
+<p><img src="https://mmbiz.qpic.cn/mmbiz_jpg/CqVtn2pH8E7GHzdKnRfBbCl34iciakkIdLeTyrOyLkKpsFibyA7ssxVvGhQuheicH1kJhicID5LLzfkIJIgZs4GL5kg/640?wx_fmt=jpeg"
+	
+	
+	
+	loading="lazy"
+	
+	
+></p>
+<p>我想重点说一下这个改动。</p>
+<p>微信的“看一看”在我看来一直是一个鸡肋的区域，做了一个类似“低配版今日头条”一样的东西，入口又藏得极深，根本毫无用处。</p>
+<p>但现在不是了。</p>
+<p>由于被朋友点击了“好看”的文章能直接进入这个区域，且下面可以直接跟微信好友进行互动，这就等于把朋友圈的一部分“推荐文章”的功能移植了过去。</p>
+<p>以往请辩的读者让我最揪心的一句话就是：蔡叔，这篇文章真的很好，但原谅我只会默默点个赞而不会分享到朋友圈，因为我怕被喷。</p>
+<p>如今，只要在右下角点击一下“好看”就等于完成了分享，你不需要打赏我，也不需要对“没有进行任何分享”而感到欠了我。你觉得好看就点一下，帮助进行了传播又不对你的朋友造成打扰，还容易找到同频的人。</p>
+<p><strong>每个人都可以、也应该单纯而自由地表达自己的态度</strong> ——微信又做了对的事。</p>
+<p><img src="https://mmbiz.qpic.cn/mmbiz_gif/CqVtn2pH8E7Av1JxBgIJjuzicibQp2KHB3jvIBHlnsCHzjsn9BllsQvCicc9oyuYE4LnoJyLiaxW7PnicqZMQVBpcaQ/640?wx_fmt=gif"
+	
+	
+	
+	loading="lazy"
+	
+	
+></p>
+<p>今天的测试内容是： <strong>有多少比例的用户会在右下角点击“好看”。</strong></p>
+<p>我跟公司同事打了个赌，我说会超过5%，他们说肯定不会到，赌资是一顿下午茶。我很久没喝下午茶了，让我赢一下？感谢各位。</p>
+<p><strong>为防错过更新，请将请辩设为“星标”</strong></p>
+<p>**<br>
+**</p>
+<p><strong>感谢~</strong></p>
+<p><img src="https://mmbiz.qpic.cn/mmbiz_gif/CqVtn2pH8E7ym8jt2jdLiboUDZku4VF9qOzkiaPPCzAeYIficZ5zictF6EREzqTicJgCw5IB4jkA42ibic4icX2vztOTrA/640?wx_fmt=gif"
+	
+	
+	
+	loading="lazy"
+	
+	
+></p>
+<p>预览时标签不可点</p>
+<p>微信扫一扫<br>
+关注该公众号</p>
+<p>微信扫一扫<br>
+使用小程序</p>
+<hr>
+<hr>
+<hr>
+<p>×  分析</p>
+<p>__</p>
+<p><img src="http://mmbiz.qpic.cn/mmbiz_png/kyOou44zraaEA6BfIoOf3UenQIoG9KsGITcW71ClLAVgBCr3VWM6e5g4LYqKeU02Q0xnMY3bJ3kicDtrTicicDUSg/0?wx_fmt=png"
+	
+	
+	
+	loading="lazy"
+	
+		alt="作者头像"
+	
+	
+></p>
+<p>微信扫一扫可打开此内容，<br>
+使用完整服务</p>
+<p>：  ，  ，  ，  ，  ，  ，  ，  ，  ，  ，  ，  ，  。  视频  小程序  赞  ，轻点两下取消赞  在看  ，轻点两下取消在看
+分享  留言  收藏  听过</p>
+
+</section>
+
+
+    <footer class="article-footer">
+    
+    <section class="article-tags">
+        
+            <a href="/tags/%E8%BE%A9%E8%AE%BA/">辩论</a>
+        
+    </section>
+
+
+    
+    <section class="article-copyright">
+        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <path d="M14.5 9a3.5 4 0 1 0 0 6" />
+</svg>
+
+
+
+        <span>Licensed under CC BY-NC-SA 4.0</span>
+    </section>
+    </footer>
+
+
+    
+        <link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI&#43;WdtXRGWt2kTvGFasHpSy3SV"crossorigin="anonymous"
+            ><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG&#43;vnGctmUb0ZY0l8"crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"integrity="sha384-&#43;VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4&#43;/RRE05"crossorigin="anonymous"
+                defer
+                >
+            </script><script>
+    window.addEventListener("DOMContentLoaded", () => {
+	const mainArticleElement = document.querySelector(".main-article");
+        renderMathInElement(mainArticleElement, {
+            delimiters: [
+                { left: "$$", right: "$$", display: true },
+                { left: "$", right: "$", display: false },
+                { left: "\\(", right: "\\)", display: false },
+                { left: "\\[", right: "\\]", display: true }
+            ],
+            ignoredClasses: ["gist"]
+        });})
+</script>
+
+    
+</article>
+
+    
+
+    
+
+<aside class="related-content--wrapper">
+    <h2 class="section-title">Related content</h2>
+    <div class="related-content">
+        <div class="flex article-list--tile">
+            
+                
+<article class="">
+    <a href="/%E8%AF%B7%E8%BE%A9/20181219%E5%BE%AE%E4%BF%A1%E9%87%8C%E8%BF%98%E6%9C%89%E5%87%A0%E4%B8%AA%E6%9C%8B%E5%8F%8B%E7%9F%A5%E9%81%93%E4%BD%A0%E5%9C%A8%E5%B9%B2%E4%BB%80%E4%B9%88/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">微信里还有几个朋友知道你在干什么</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="">
+    <a href="/%E8%AF%B7%E8%BE%A9/20181215%E4%B8%80%E5%9D%97%E5%B1%8F%E5%B9%95%E8%83%BD%E4%B8%8D%E8%83%BD%E6%94%B9%E5%8F%98%E6%95%99%E8%82%B2/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">一块屏幕能不能改变教育</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="">
+    <a href="/%E8%AF%B7%E8%BE%A9/20181214%E7%88%B1%E6%83%85%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BC%9A%E6%B6%88%E5%A4%B1/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">爱情为什么会消失</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="">
+    <a href="/%E8%AF%B7%E8%BE%A9/20181213%E6%88%91%E6%9D%80%E7%9A%84%E4%B8%8D%E6%98%AF%E5%88%AB%E4%BA%BA%E6%88%91%E6%9D%80%E7%9A%84%E6%98%AF%E6%88%91%E5%A6%88/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">我杀的不是别人我杀的是我妈</h2>
+        </div>
+    </a>
+</article>
+
+            
+                
+<article class="">
+    <a href="/%E8%AF%B7%E8%BE%A9/20181210%E8%A1%A8%E7%99%BD%E5%9B%B0%E9%9A%BE%E6%88%91%E5%B8%AE%E4%BD%A0/">
+        
+        
+
+        <div class="article-details">
+            <h2 class="article-title">表白困难我帮你</h2>
+        </div>
+    </a>
+</article>
+
+            
+        </div>
+    </div>
+</aside>
+
+     
+    
+        
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+        2025 芊墨的个人博客
+    </section>
+    
+    <section class="powerby">
+        
+            © 2025 李芊墨 <br/>
+        Built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> <br />
+        Theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.31.0">Stack</a></b> designed by <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a>
+    </section>
+</footer>
+
+
+    
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+    
+    <div class="pswp__bg"></div>
+
+    
+    <div class="pswp__scroll-wrap">
+
+        
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        
+        <div class="pswp__ui pswp__ui--hidden">
+
+            <div class="pswp__top-bar">
+
+                
+
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                
+                
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
+                defer
+                >
+            </script><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
+            ><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
+            >
+
+            </main>
+        </div>
+        <script 
+                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
+                
+                >
+            </script><script type="text/javascript" src="/ts/main.b5f500271a2278a799c8f8ff0a0ef390c6e88f2033d6f6565967fea97832a96e.js" defer></script>
+<script>
+    (function () {
+        const customFont = document.createElement('link');
+        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+
+        customFont.type = "text/css";
+        customFont.rel = "stylesheet";
+
+        document.head.appendChild(customFont);
+    }());
+</script>
+
+    </body>
+</html>

@@ -1,0 +1,81 @@
+﻿{{ define "main" }}
+<div style="max-width: 900px; margin: 50px auto; padding: 20px;">
+    <h1 style="text-align: center; margin-bottom: 40px;">搜索文章</h1>
+    
+    <div style="margin-bottom: 40px;">
+        <input 
+            type="text" 
+            id="searchBox" 
+            placeholder="🔍 输入关键词搜索 1936 篇文章..."
+            style="
+                width: 100%;
+                padding: 25px;
+                font-size: 20px;
+                border: 3px solid #4a90e2;
+                border-radius: 12px;
+                box-sizing: border-box;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            "
+            autofocus
+        />
+    </div>
+    
+    <div id="hint" style="text-align: center; color: #999; margin-bottom: 20px;">
+        输入至少2个字符开始搜索
+    </div>
+    
+    <div id="results"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
+<script>
+const searchBox = document.getElementById('searchBox');
+const results = document.getElementById('results');
+const hint = document.getElementById('hint');
+let fuse = null;
+
+fetch('/index.json')
+    .then(res => res.json())
+    .then(data => {
+        fuse = new Fuse(data, {
+            keys: ['title', 'content'],
+            threshold: 0.4
+        });
+        hint.textContent = '搜索已就绪,共 ' + data.length + ' 篇文章';
+        hint.style.color = '#4a90e2';
+    });
+
+searchBox.addEventListener('input', function(e) {
+    const query = e.target.value.trim();
+    if (query.length < 2) {
+        results.innerHTML = '';
+        hint.style.display = 'block';
+        return;
+    }
+    hint.style.display = 'none';
+    
+    const searchResults = fuse.search(query).slice(0, 30);
+    
+    if (searchResults.length === 0) {
+        results.innerHTML = '<p style="text-align:center;color:#999;">未找到结果</p>';
+        return;
+    }
+    
+    let html = '<div style="margin-top: 30px;">';
+    searchResults.forEach((item, i) => {
+        html += `
+            <div style="padding: 20px; margin-bottom: 15px; border: 1px solid #eee; border-radius: 8px; background: white;">
+                <h3 style="margin: 0 0 10px 0;">
+                    <a href="${item.item.permalink}" style="color: #333; text-decoration: none;">
+                        ${i + 1}. ${item.item.title}
+                    </a>
+                </h3>
+                <p style="color: #666; margin: 0;">${item.item.content ? item.item.content.substring(0, 150) + '...' : ''}</p>
+            </div>
+        `;
+    });
+    html += '</div>';
+    results.innerHTML = html;
+});
+</script>
+{{ end }}
