@@ -1,12 +1,12 @@
 baseURL = 'https://blog.liqianmo.ink/'
 languageCode = 'zh-cn'
-title = '芊墨的个人博客'
+title = '的个人博客'
 theme = "stack"
 
 [pagination]
 pagerSize = 20
 
-copyright = "© 2025 李芊墨"
+copyright = "© 2025 "
 
 [outputs]
     home = ["HTML", "RSS", "JSON"]
